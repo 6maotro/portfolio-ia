@@ -246,6 +246,10 @@ body{font-size:16px}
 .svc .go{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center;transition:transform .5s var(--ease),background .3s var(--ease)}
 .svc .row:hover .go{transform:translate(2px,-2px) scale(1.08);background:#fff}
 @media (max-width:820px){.hero h1{font-size:2.6rem;line-height:1.02}.hero h1 br{display:none}.hero h1 span::before{content:" "}}
+.reel{position:relative;background:#000}
+.reel .loop{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.reel .play{position:absolute;inset:0;background:transparent;aspect-ratio:auto;border-radius:0}
+.reel .play:hover .tag{background:#fff}
 
 </style>
 <script data-goatcounter="https://thomas6mao.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -259,7 +263,7 @@ body{font-size:16px}
   <h1>Tus productos merecen<br><span>más que un packshot.</span></h1>
   <p class="say">Para Facebook e Instagram: tus productos reales, varios ganchos para probar, entregados en 7 días.</p>
   <div class="ctas"><a class="btn" href="#meta" data-goatcounter-click="clic-hero-realisations" data-goatcounter-title="Hero: trabajos es">Ver los anuncios<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a><a class="btn btn-light" href="https://wa.me/33612225566?text=Hola%20Thomas%2C%20acabo%20de%20ver%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20hablar%20de%20un%20anuncio%20en%20v%C3%ADdeo." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-hero" data-goatcounter-title="WhatsApp (hero) es">Pedir presupuesto<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></div>
-  <div class="shell"><div class="core"><button class="play h " data-src="../videos/showreel.mp4" aria-label="Ver el vídeo: Showreel 2026"><img src="../videos/showreel-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag"><b><svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg></b>Ver · 1:04</span></button></div></div>
+  <div class="shell"><div class="core"><div class="reel"><video class="loop" src="../videos/showreel-loop.mp4" poster="videos/showreel-loop-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><button class="play h" data-src="../videos/showreel.mp4" aria-label="Ver el vídeo: Showreel 2026"><span class="tag"><b><svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg></b>Ver con sonido · 1:04</span></button></div></div></div>
 </header>
 <main>
 <section class="band services" id="services">
@@ -358,7 +362,7 @@ document.querySelectorAll('.play').forEach(function(b){
     var el;
     if(b.dataset.yt){el=document.createElement('iframe');el.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';el.allow='autoplay; encrypted-media; picture-in-picture';el.allowFullscreen=true;el.title='Vidéo';}
     else{el=document.createElement('video');el.src=b.dataset.src;el.controls=true;el.autoplay=true;el.playsInline=true;el.setAttribute('playsinline','');}
-    var d=document.createElement('div');d.className='playing '+(b.classList.contains('v')?'v':'h');d.appendChild(el);b.replaceWith(d);
+    var d=document.createElement('div');d.className='playing '+(b.classList.contains('v')?'v':'h');d.appendChild(el);var r=b.closest('.reel');(r||b).replaceWith(d);
     if(el.play){var p=el.play();if(p&&p.catch)p.catch(function(){});}
   });
 });
@@ -391,6 +395,8 @@ document.querySelectorAll('.play').forEach(function(b){
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting&&map[x.target.id]){seg.forEach(function(a){a.classList.remove('on')});map[x.target.id].classList.add('on');}})},{rootMargin:'-40% 0px -55% 0px'});
   ['meta','motion','films'].forEach(function(id){var e=document.getElementById(id);if(e)io.observe(e)});
 })();
+
+(function(){var v=document.querySelector('.reel .loop');if(!v)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();return;}var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();
 
 </script>
 </body>
