@@ -151,6 +151,7 @@ section>*{max-width:1200px;margin-left:auto;margin-right:auto}
 .sv-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.2rem;align-items:start}
 .grid-v3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;max-width:900px}
 @media (max-width:860px){.sv-head{grid-template-columns:1fr;gap:1.2rem}.sv-head img{width:220px}.sv-grid{grid-template-columns:1fr 1fr}.sv-main{grid-column:1/-1}.grid-v3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sv-one{grid-template-columns:minmax(0,760px)}
 /* CATEGORIES */
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1rem}
 .cat{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;background:var(--card);transition:border-color .3s,transform .3s var(--ease)}
@@ -355,13 +356,14 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
   </div>
 
   <div class="block" id="meta">
-    <div class="block-head"><span class="cat-n">01</span><h3 class="block-title">Meta Ads</h3><p>Formats verticaux pour le fil et les stories : accroche dans les premières secondes, produit au centre, une seule cible. Les pubs Son-Vidéo.com et leurs résultats sont présentées plus bas.</p></div>
-    <div class="grid-v3">
+    <div class="block-head"><span class="cat-n">01</span><h3 class="block-title">Meta Ads</h3><p>Formats verticaux pour le fil et les stories : accroche dans les premières secondes, produit au centre, une seule cible.</p></div>
+    <div class="grid-v4">
+    <article class="vcard reveal"><button class="vwrap v thumb" data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9 %</span><span class="pl">Taux de clic</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div></article>
       
       
       <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/duolingo-spec.mp4" aria-label="Lire la vidéo : Duolingo · 3 years in Spain"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:24</span></button><div class="vinfo"><div class="vtag spec">Spec ad · Concept</div><h3>Duolingo · 3 years in Spain</h3><p>Trois ans en Espagne sans parler espagnol, puis 5 minutes par jour. Le format de l'app devient la pub.</p></div></article>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:16</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div></article>
       <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/denim-jacket.mp4" aria-label="Lire la vidéo : Denim Jacket"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:22</span></button><div class="vinfo"><div class="vtag">Mode · De la photo au film</div><h3>Denim Jacket</h3><p>Une simple photo de produit transformée en plan de cinéma.</p></div></article>
-      <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/tri-for-fun.mp4" aria-label="Lire la vidéo : Tri For Fun"><img src="videos/tri-for-fun-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:10</span></button><div class="vinfo"><div class="vtag">Commerce local · En cours</div><h3>Tri For Fun</h3><p>Une boutique de triathlon à Barcelone : maquette 3D, puis IA. Le magasin reste reconnaissable.</p></div></article>
     </div>
   
   </div>
@@ -393,15 +395,13 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
     <div>
       <div class="section-label">Expérience</div>
       <h2 class="section-title">Deux ans chez Son-Vidéo.com</h2>
-      <p class="intro">Leader français de la hi-fi et du home-cinéma. Traffic manager avec <strong>260 K€ par an</strong> sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads.</p>
+      <p class="intro">Leader français de la hi-fi et du home-cinéma. Traffic manager avec <strong>260 K€ par an</strong> sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads. Cambridge Melomania et Elipson, plus haut, viennent de là aussi.</p>
     </div>
   </div>
-  <div class="sv-grid">
+  <div class="sv-grid sv-one">
     <div class="sv-main">
       <article class="vcard reveal"><button class="vwrap h thumb" data-yt="yYmcGXhiPa4" aria-label="Lire la vidéo : Lancement des Soldes, Son-Vidéo.com"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Meta Ads · Soldes</div><h3>Lancement des Soldes</h3><p>Une vidéo simple, des produits fidèles et une offre visible dès la première seconde. C'est l'offre qui a fait la vente.</p><div class="perf"><div><span class="pn">194</span><span class="pl">Achats</span></div><div><span class="pn">2,61 €</span><span class="pl">Coût / achat</span></div><div><span class="pn">1,27 %</span><span class="pl">Taux de clic</span></div></div></div></article>
     </div>
-    <article class="vcard reveal"><button class="vwrap v thumb" data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9 %</span><span class="pl">Taux de clic</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div></article>
-    <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:16</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div></article>
   </div>
 </section>
 
