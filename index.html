@@ -257,6 +257,46 @@ footer{padding:48px var(--m) 24px}
   .wm{font-size:9vw!important}
 }
 
+/* sections as bands */
+.band{padding:120px var(--m) 120px;margin-top:0}
+.services,.sv,.method,.about{background:var(--surface)}
+.contact{margin-top:0}
+.stitle{font-size:clamp(2.75rem,1.6rem + 4vw,5.5rem);line-height:.95;letter-spacing:-.045em}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:48px}
+.shead .lead{max-width:40ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.svc .row{display:flex;flex-direction:column;gap:12px;background:var(--bg);padding:28px 24px}
+.svc .row:nth-child(n){background:var(--bg)}
+.svc .row h3{font-size:clamp(1.5rem,1.1rem + 1vw,2rem)}
+.svc .row .terms{margin-top:auto;color:var(--muted);font-size:var(--small)}
+.svc-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:32px}
+.svc-foot p{max-width:56ch}
+.subnav{display:flex;gap:8px;margin:-16px 0 56px;flex-wrap:wrap}
+.subnav a{background:var(--surface);padding:12px 20px;font-weight:600;text-decoration:none;font-size:var(--body);transition:background .2s,color .2s}
+.subnav a:hover{background:var(--ink);color:#fff}
+.block{scroll-margin-top:90px}
+.band{scroll-margin-top:64px}
+.sv .t{background:var(--bg)}
+.sv .t-acc{background:var(--accent)}
+.t-say h3{font-size:clamp(1.6rem,1.1rem + 1.4vw,2.4rem);margin-bottom:14px}
+.method{display:block}
+.method .steps li:nth-child(odd){background:var(--bg)}
+.about{display:block}
+.about-grid{display:grid;grid-template-columns:7fr 5fr;gap:48px}
+.about .tl div{background:var(--bg)}
+.faq{display:block}
+.faq .acc{max-width:980px;margin-left:auto}
+.behind .chars img{aspect-ratio:3/4}
+.bar ul a.on{color:var(--accent)}
+@media (max-width:820px){
+  .band{padding:80px 12px}
+  .shead{display:block}.shead .lead{margin-top:14px;font-size:18px}
+  .stitle{font-size:13vw}
+  .svc{grid-template-columns:1fr}
+  .svc-foot{display:block}.svc-foot .btn{margin-top:20px;width:100%}
+  .about-grid{grid-template-columns:1fr}
+}
+
 </style>
 <script data-goatcounter="https://thomas6mao.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -270,34 +310,33 @@ footer{padding:48px var(--m) 24px}
       <h1 class="wm">Des pubs IA qui vendent.</h1>
       <p class="say">Pour Facebook et Instagram : vos vrais produits, plusieurs accroches à tester, livrées en 7 jours.</p>
       <a class="btn" href="#meta" data-goatcounter-click="clic-hero-realisations" data-goatcounter-title="Hero : réalisations fr">Voir les pubs</a>
-    </div><div class="reel"><button class="play h " data-src="videos/showreel.mp4" aria-label="Lire la vidéo : Showreel 2026"><img src="videos/showreel-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 1:04</span></button><span class="strip s2">Showreel 2026, une minute</span></div></div><div class="col" style="--off:-130px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/duolingo-spec-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">Duolingo</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/delta-fraternite-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s4">Delta Fraternité</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-lancement-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a></div><div class="col" style="--off:-20px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s2">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/univers-anime-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s3">Univers animé</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/denim-jacket-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s4">Denim Jacket</span></a></div><div class="col" style="--off:-70px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/soldes-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s2">Lancement des Soldes</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/cambridge-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">Cambridge Melomania</span></a></div></header>
+    </div><div class="reel"><button class="play h " data-src="videos/showreel.mp4" aria-label="Lire la vidéo : Showreel 2026"><img src="videos/showreel-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 1:04</span></button><span class="strip s2">Showreel 2026, une minute</span></div></div><div class="col" style="--off:-130px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/duolingo-spec-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">Duolingo</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/delta-fraternite-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s4">Delta Fraternité</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-lancement-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a></div><div class="col" style="--off:-20px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s2">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/univers-anime-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s3">Univers animé</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/denim-jacket-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s4">Denim Jacket</span></a></div><div class="col" style="--off:-70px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/soldes-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s2">Lancement des Soldes</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/burglary-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s3">Burglary</span></a></div></header>
 <main>
-<section class="split" id="services">
-  <div class="split-l reveal">
-    <h2 class="zig"><span>Trois accroches,</span><span class="r">un gagnant.</span></h2>
-    <div class="split-foot"><p>Ancien traffic manager, j'ai géré 260 K€ par an sur Meta et Google. Chaque vidéo est pensée pour être testée, pas seulement pour être belle.</p><a class="btn" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-services" data-goatcounter-title="WhatsApp (services) fr">Demander un devis</a></div>
-  </div>
-  <div class="rows">
+<section class="band services" id="services">
+  <div class="shead"><h2 class="stitle">Ce que je fais</h2><p class="lead">Des pubs vidéo pour Facebook et Instagram, réalisées en IA. Chaque vidéo est livrée avec 2 à 3 débuts différents : on les teste, et on garde celui qui vend le plus.</p></div>
+  <div class="svc">
     <div class="row reveal"><h3>Créas Meta Ads</h3><p>Des vidéos natives pour Facebook et Instagram, qui ne ressemblent pas à des pubs.</p><p class="terms">9:16, 4:5 et 1:1 · 2 à 3 accroches par vidéo · une cible par créa</p></div>
     <div class="row reveal"><h3>Motion design</h3><p>Votre produit, votre site ou votre offre animés, sans tournage.</p><p class="terms">Lancements · démo produit · lisible sans le son</p></div>
     <div class="row reveal"><h3>Films IA</h3><p>Des histoires avec de vrais personnages, de vrais décors et une chute.</p><p class="terms">Personnage identique d'une scène à l'autre · vos produits reconnaissables · sans studio</p></div>
     <div class="row reveal"><h3>Stratégie créa</h3><p>Ce qui décide de la performance, avant même l'image.</p><p class="terms">Personas · angles · plan de test et lecture des résultats</p></div>
   </div>
+  <div class="svc-foot"><p>Ancien traffic manager, j'ai géré 260 K€ par an sur Meta et Google. Chaque vidéo est pensée pour être testée, pas seulement pour être belle.</p><a class="btn" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-services" data-goatcounter-title="WhatsApp (services) fr">Demander un devis</a></div>
 </section>
-<section class="work" id="realisations"><div class="shead"><h2 class="giant">Réalisations</h2><p class="lead">Trois types de projets : des pubs Meta Ads, du motion design et des films IA. Cliquez pour lancer une vidéo.</p></div><div class="block" id="meta">
+<section class="band work" id="realisations"><div class="shead"><h2 class="stitle">Réalisations</h2><p class="lead">Trois types de projets. Cliquez sur une vidéo pour la lancer.</p></div><p class="subnav"><a href="#meta">Meta Ads</a><a href="#motion">Motion design</a><a href="#films">Films IA</a></p><div class="block" id="meta">
   <div class="head"><h3 class="sub">Meta Ads</h3><p>Des pubs pour le fil Facebook et Instagram : une cible, une accroche, le vrai produit.</p></div>
   <div class="wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire</span></button><figcaption><span>Cambridge Melomania</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/duolingo-spec.mp4" aria-label="Lire la vidéo : Duolingo, 3 years in Spain"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:24</span></button><figcaption><span>Duolingo</span><span class="soft">Spec ad</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:16</span></button><figcaption><span>Elipson Prestige Facet 6B</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/denim-jacket.mp4" aria-label="Lire la vidéo : Denim Jacket"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:22</span></button><figcaption><span>Denim Jacket</span><span class="soft">De la photo au film</span></figcaption></figure></div>
 </div><div class="block" id="motion">
-  <div class="head"><h3 class="sub">Motion</h3><p>Une série pour MesPlaques : un lancement et trois accroches différentes sur le même produit, pour trouver celle qui arrête le scroll.</p></div>
+  <div class="head"><h3 class="sub">Motion design</h3><p>Une série pour MesPlaques : un lancement et trois accroches différentes sur le même produit, pour trouver celle qui arrête le scroll.</p></div>
   <div class="wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-lancement.mp4" aria-label="Lire la vidéo : MesPlaques, le lancement"><img src="videos/mesplaques-lancement-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:25</span></button><figcaption><span>Le lancement</span><span class="soft">25 s</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-tout-choisi.mp4" aria-label="Lire la vidéo : MesPlaques, « Vous avez tout choisi »"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« Vous avez tout choisi »</span><span class="soft">Accroche 1</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-ads-1.mp4" aria-label="Lire la vidéo : MesPlaques, « Votre région de cœur »"><img src="videos/mesplaques-ads-1-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« Votre région de cœur »</span><span class="soft">Accroche 2</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-ads-2.mp4" aria-label="Lire la vidéo : MesPlaques, « 135 € »"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« 135 € »</span><span class="soft">Accroche 3</span></figcaption></figure></div>
 </div><div class="block" id="films">
   <div class="head"><h3 class="sub">Films IA</h3><p>Des pubs qui se regardent comme des courts-métrages : un personnage, une tension, une chute.</p></div>
   <div class="wall"><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/burglary.mp4" aria-label="Lire la vidéo : Burglary"><img src="videos/burglary-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:33</span></button><figcaption><span>Burglary</span><span class="soft">Mode</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/delta-fraternite.mp4" aria-label="Lire la vidéo : Delta Fraternité"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:29</span></button><figcaption><span>Delta Fraternité</span><span class="soft">Mode</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/pecatto.mp4" aria-label="Lire la vidéo : Pecatto, 6 pecados capitales"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:31</span></button><figcaption><span>Pecatto, 6 pecados capitales</span><span class="soft">Restaurant</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/univers-anime.mp4" aria-label="Lire la vidéo : Univers animé"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:26</span></button><figcaption><span>Univers animé</span><span class="soft">Animation</span></figcaption></figure></div>
 </div></section>
-<section class="sv" id="son-video">
+<section class="band sv" id="son-video">
+  <div class="shead"><h2 class="stitle">Expérience</h2><p class="lead">Deux ans chez Son-Vidéo.com, avec les résultats de mes pubs.</p></div>
   <div class="sv-board">
     <div class="t t-logo reveal"><img src="img/son-video.png" alt="Son-Vidéo.com" width="300" height="42"></div>
-    <div class="t t-say reveal"><h2>Deux ans chez Son-Vidéo.com</h2><p>Leader français de la hi-fi et du home-cinéma. Traffic manager avec 260 K€ par an sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads.</p></div>
+    <div class="t t-say reveal"><h3>Traffic manager et pubs vidéo IA</h3><p>Leader français de la hi-fi et du home-cinéma. Traffic manager avec 260 K€ par an sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads.</p></div>
     <div class="t t-vid reveal"><button class="play h " data-yt="yYmcGXhiPa4" aria-label="Lire la vidéo : Lancement des Soldes"><img src="videos/soldes-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire</span></button></div>
     <div class="t t-num t-acc reveal"><span class="n">194</span><span>achats avec la vidéo des Soldes</span></div>
     <div class="t t-num reveal"><span class="n">2,61 €</span><span>de coût par achat sur les Soldes</span></div>
@@ -306,8 +345,8 @@ footer{padding:48px var(--m) 24px}
   </div>
   <div class="wall sv-wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire</span></button><figcaption><span>Cambridge Melomania</span><span class="soft">Animation produit</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:16</span></button><figcaption><span>Elipson Prestige Facet 6B</span><span class="soft">Face caméra</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/xgimi-mogo-4.mp4" aria-label="Lire la vidéo : XGIMI MoGo 4"><img src="videos/xgimi-mogo-4-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:20</span></button><figcaption><span>XGIMI MoGo 4</span><span class="soft">Récit d’usage</span></figcaption></figure></div>
 </section>
-<section class="plans" id="offres">
-  <h2 class="head2">Travailler ensemble</h2>
+<section class="band plans" id="offres">
+  <div class="shead"><h2 class="stitle">Offres</h2><p class="lead">Trois façons de travailler ensemble, sur devis.</p></div>
   <div class="ptable" role="table" aria-label="Les trois façons de travailler ensemble">
     <div class="pr ph" role="row"><span role="columnheader"></span><span class="pick" role="columnheader">Le Pilote</span><span role="columnheader">L'abonnement</span><span role="columnheader">Sur mesure</span></div>
     <div class="pr" role="row"><span role="rowheader">Pour qui</span><span class="pick" role="cell">Tester sans risque</span><span role="cell">Publier et tester chaque mois</span><span role="cell">Entreprises et projets ponctuels</span></div>
@@ -318,8 +357,8 @@ footer{padding:48px var(--m) 24px}
     <div class="pr pb" role="row"><span></span><span class="pick"><a class="btn btn-ink" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pilote." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Offre Pilote fr">Commencer le Pilote</a></span><span><a class="btn btn-line" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27aimerais%20en%20savoir%20plus%20sur%20l%27abonnement%20mensuel." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Offre mensuelle fr">Parler de l'abonnement</a></span><span><a class="btn btn-line" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27ai%20un%20projet%20vid%C3%A9o%20sur%20mesure%20pour%20mon%20entreprise." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-surmesure" data-goatcounter-title="Offre sur mesure fr">Parler d'un projet</a></span></div>
   </div>
 </section>
-<section class="method" id="methode">
-  <h2 class="head2">Du brief au test</h2>
+<section class="band method" id="methode">
+  <div class="shead"><h2 class="stitle">Méthode</h2><p class="lead">Du brief au test, en cinq étapes.</p></div>
   <ol class="steps">
     <li class="reveal"><h3>Le brief</h3><p>30 minutes sur votre produit, vos clients, votre offre et vos chiffres actuels.</p></li>
     <li class="reveal"><h3>L'angle</h3><p>Une cible, un problème qu'elle reconnaît, plusieurs accroches à tester.</p></li>
@@ -328,12 +367,13 @@ footer{padding:48px var(--m) 24px}
     <li class="reveal"><h3>Le test</h3><p>On lit les résultats, on garde ce qui marche et on décline.</p></li>
   </ol>
 </section>
-<section class="behind" id="coulisses">
-  <div class="behind-t"><h2 class="head2">Un personnage, plusieurs univers</h2><p class="lead">Je garde le même personnage d'un plan à l'autre et d'une scène à l'autre. C'est ce qui permet de raconter une vraie histoire, pas seulement d'enchaîner de belles images.</p></div>
-  <div class="chars"></div>
+<section class="band behind" id="coulisses">
+  <div class="shead"><h2 class="stitle">Coulisses</h2><p class="lead">Un personnage, plusieurs univers. Je garde le même personnage d'un plan à l'autre et d'une scène à l'autre. C'est ce qui permet de raconter une vraie histoire, pas seulement d'enchaîner de belles images.</p></div>
+  <div class="chars"><img class="reveal" src="img/coulisses/c1.jpg" alt="Personnage IA, univers 1" loading="lazy"><img class="reveal" src="img/coulisses/c2.jpg" alt="Personnage IA, univers 2" loading="lazy"><img class="reveal" src="img/coulisses/c3.jpg" alt="Personnage IA, univers 3" loading="lazy"><img class="reveal" src="img/coulisses/c4.jpg" alt="Fiche de référence du personnage" loading="lazy"></div>
 </section>
-<section class="about" id="about">
-  <div class="about-l reveal"><img class="avatar" src="img/logo-6mao.jpg" alt="Logo 6mao" width="96" height="96"><h2 class="head2">6mao, c'est Thomas Simão</h2>
+<section class="band about" id="about">
+  <div class="shead"><h2 class="stitle">À propos</h2><p class="lead">6mao, c'est Thomas Simão.</p></div>
+  <div class="about-grid"><div class="about-l reveal"><img class="avatar" src="img/logo-6mao.jpg" alt="Logo 6mao" width="96" height="96">
     <p>J'ai commencé par piloter des campagnes Google Ads et Meta Ads, chez EasyLounge puis au Groupe Foncier de France. Très vite, j'ai compris que le contenu était le levier le plus sous-estimé de la publicité.</p>
     <p>Chez Son-Vidéo.com, en tant que traffic manager, j'ai géré 260 K€ de budget par an et produit les vidéos publicitaires en interne avec l'IA.</p>
     <p>Aujourd'hui, sous le nom 6mao, je réalise en entrepreneur individuel des créas Meta Ads, du motion design et des films en IA pour des marques e-commerce, des commerces et des agences. Je travaille en français, anglais, espagnol et portugais.</p>
@@ -347,10 +387,10 @@ footer{padding:48px var(--m) 24px}
     </dl>
     <p class="tools reveal">Outils : Higgsfield, Seedance, Kling, Sora, Blender, Meta Ads, Google Ads, GA4, Looker Studio.</p>
     <p class="tools reveal">Master 2 Marketing Digital, ICD Business School.</p>
-  </div>
+  </div></div>
 </section>
-<section class="faq" id="faq"><h2 class="head2 sticky">Questions fréquentes</h2><div class="acc"><details name="faq" class="reveal"><summary>Faut-il organiser un tournage ?<i aria-hidden="true"></i></summary><p>Non. Je pars de vos photos et vidéos produits, ou de quelques images de votre lieu. Le reste est créé en IA ou en motion design. Pas de studio, pas d'acteurs à recruter.</p></details><details name="faq" class="reveal"><summary>Est-ce que ça se voit que c'est de l'IA ?<i aria-hidden="true"></i></summary><p>Je travaille la lumière, le grain et le jeu pour un rendu naturel. Vos vrais produits et votre vrai lieu restent au centre.</p></details><details name="faq" class="reveal"><summary>En combien de temps ?<i aria-hidden="true"></i></summary><p>7 jours pour un Pilote, après un brief de 30 minutes.</p></details><details name="faq" class="reveal"><summary>Je peux utiliser les vidéos partout ?<i aria-hidden="true"></i></summary><p>Oui : réseaux sociaux, publicités, site, écran en boutique. Elles vous appartiennent.</p></details><details name="faq" class="reveal"><summary>Vous gérez aussi les campagnes Meta ?<i aria-hidden="true"></i></summary><p>Oui, en option dans l'abonnement : je diffuse les créas, je teste les accroches et je fais le bilan avec les chiffres de vente. Le budget publicitaire est payé directement à Meta.</p></details><details name="faq" class="reveal"><summary>Pourquoi plusieurs accroches par vidéo ?<i aria-hidden="true"></i></summary><p>Parce que les trois premières secondes font l'essentiel de la performance. Tester plusieurs ouvertures sur la même vidéo, c'est le moyen le plus rapide de trouver celle qui vend.</p></details></div></section>
-<section class="contact" id="contact">
+<section class="band faq" id="faq"><div class="shead"><h2 class="stitle">Questions</h2><p class="lead">Ce qu'on me demande souvent.</p></div><div class="acc"><details name="faq" class="reveal"><summary>Faut-il organiser un tournage ?<i aria-hidden="true"></i></summary><p>Non. Je pars de vos photos et vidéos produits, ou de quelques images de votre lieu. Le reste est créé en IA ou en motion design. Pas de studio, pas d'acteurs à recruter.</p></details><details name="faq" class="reveal"><summary>Est-ce que ça se voit que c'est de l'IA ?<i aria-hidden="true"></i></summary><p>Je travaille la lumière, le grain et le jeu pour un rendu naturel. Vos vrais produits et votre vrai lieu restent au centre.</p></details><details name="faq" class="reveal"><summary>En combien de temps ?<i aria-hidden="true"></i></summary><p>7 jours pour un Pilote, après un brief de 30 minutes.</p></details><details name="faq" class="reveal"><summary>Je peux utiliser les vidéos partout ?<i aria-hidden="true"></i></summary><p>Oui : réseaux sociaux, publicités, site, écran en boutique. Elles vous appartiennent.</p></details><details name="faq" class="reveal"><summary>Vous gérez aussi les campagnes Meta ?<i aria-hidden="true"></i></summary><p>Oui, en option dans l'abonnement : je diffuse les créas, je teste les accroches et je fais le bilan avec les chiffres de vente. Le budget publicitaire est payé directement à Meta.</p></details><details name="faq" class="reveal"><summary>Pourquoi plusieurs accroches par vidéo ?<i aria-hidden="true"></i></summary><p>Parce que les trois premières secondes font l'essentiel de la performance. Tester plusieurs ouvertures sur la même vidéo, c'est le moyen le plus rapide de trouver celle qui vend.</p></details></div></section>
+<section class="band contact" id="contact">
   <div class="marquee" aria-hidden="true"><div class="mq"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><img src="videos/burglary-cover.jpg" alt="" loading="lazy"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" loading="lazy"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy"><img src="videos/xgimi-mogo-4-cover.jpg" alt="" loading="lazy"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" loading="lazy"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><img src="videos/burglary-cover.jpg" alt="" loading="lazy"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" loading="lazy"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy"><img src="videos/xgimi-mogo-4-cover.jpg" alt="" loading="lazy"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" loading="lazy"></div></div>
   <h2 class="head2">Parlons de votre prochaine campagne.</h2>
   <p class="lead">Une question, une idée, un projet : écrivez-moi, je réponds dans la journée.</p>
@@ -384,6 +424,13 @@ document.querySelectorAll('.play').forEach(function(b){
     });
   },{rootMargin:'0px 0px -6% 0px'});
   els.forEach(function(e){io.observe(e)});
+})();
+
+(function(){
+  var links={};document.querySelectorAll('.bar ul a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting&&links[x.target.id]){for(var k in links)links[k].classList.remove('on');links[x.target.id].classList.add('on');}})},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main > section[id]').forEach(function(s){io.observe(s)});
 })();
 
 </script>
