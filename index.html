@@ -297,6 +297,45 @@ footer{padding:48px var(--m) 24px}
   .about-grid{grid-template-columns:1fr}
 }
 
+/* polish */
+::selection{background:var(--accent);color:#fff}
+html{scrollbar-color:#bdb8ae var(--bg);accent-color:var(--accent);caret-color:var(--accent)}
+h1,h2,h3,.lead{text-wrap:balance}
+p{text-wrap:pretty}
+a{text-underline-offset:.2em;text-decoration-thickness:1px}
+.t-num .n,.ptable{font-variant-numeric:tabular-nums}
+.bar{transition:box-shadow .3s var(--ease)}
+.bar.scrolled{box-shadow:0 6px 24px -14px rgba(0,0,0,.25)}
+/* hero strips: one quiet voice, the orange stays on the action */
+.strip{background:var(--surface)!important;color:var(--ink)!important}
+.fr img{transition:filter .4s var(--ease)}
+.sheet:hover .fr img{filter:saturate(.85) brightness(.96)}
+.sheet .fr:hover img{filter:none}
+/* covers: calmer tag, siblings dim on hover */
+.tag{font-weight:600;letter-spacing:-.01em;opacity:.92}
+.wall:hover .w .play img{filter:brightness(.82)}
+.wall .w:hover .play img{filter:none}
+.play img{transition:transform .6s var(--ease),filter .35s var(--ease)}
+.w figcaption span:first-child{font-weight:500}
+/* services with a picture of the work */
+.svc .row{padding:0 0 24px;overflow:hidden}
+.svc-img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;margin-bottom:8px;transition:transform .8s var(--ease)}
+.svc .row:hover .svc-img{transform:scale(1.04)}
+.svc .row>:not(img){padding:0 24px}
+.svc .row h3{margin-top:12px}
+/* section heads: lead sits on the title baseline, in a calmer ink */
+.shead .lead{color:#3c3c3c}
+.block .head p{color:var(--muted)}
+/* offers: the pick column in a lighter warm tone */
+.pick{background:#fff1ea}
+.pr:nth-child(even) .pick{background:#ffe6da}
+.ph .pick{color:var(--accent)}
+/* figures */
+.t-num .n{font-size:clamp(2.2rem,1.4rem + 2.6vw,3.8rem)}
+@media (hover:none){.wall:hover .w .play img,.sheet:hover .fr img{filter:none}}
+.bar .langs a[aria-current]{color:var(--accent);font-weight:600}
+.mq{animation:none;transform:translateX(-4%)}
+
 </style>
 <script data-goatcounter="https://thomas6mao.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -315,10 +354,10 @@ footer{padding:48px var(--m) 24px}
 <section class="band services" id="services">
   <div class="shead"><h2 class="stitle">Ce que je fais</h2><p class="lead">Des pubs vidéo pour Facebook et Instagram, réalisées en IA. Chaque vidéo est livrée avec 2 à 3 débuts différents : on les teste, et on garde celui qui vend le plus.</p></div>
   <div class="svc">
-    <div class="row reveal"><h3>Créas Meta Ads</h3><p>Des vidéos natives pour Facebook et Instagram, qui ne ressemblent pas à des pubs.</p><p class="terms">9:16, 4:5 et 1:1 · 2 à 3 accroches par vidéo · une cible par créa</p></div>
-    <div class="row reveal"><h3>Motion design</h3><p>Votre produit, votre site ou votre offre animés, sans tournage.</p><p class="terms">Lancements · démo produit · lisible sans le son</p></div>
-    <div class="row reveal"><h3>Films IA</h3><p>Des histoires avec de vrais personnages, de vrais décors et une chute.</p><p class="terms">Personnage identique d'une scène à l'autre · vos produits reconnaissables · sans studio</p></div>
-    <div class="row reveal"><h3>Stratégie créa</h3><p>Ce qui décide de la performance, avant même l'image.</p><p class="terms">Personas · angles · plan de test et lecture des résultats</p></div>
+    <div class="row reveal"><img class="svc-img" src="videos/cambridge-cover.jpg" alt="" loading="lazy"><h3>Créas Meta Ads</h3><p>Des vidéos natives pour Facebook et Instagram, qui ne ressemblent pas à des pubs.</p><p class="terms">9:16, 4:5 et 1:1 · 2 à 3 accroches par vidéo · une cible par créa</p></div>
+    <div class="row reveal"><img class="svc-img" src="videos/mesplaques-lancement-cover.jpg" alt="" loading="lazy"><h3>Motion design</h3><p>Votre produit, votre site ou votre offre animés, sans tournage.</p><p class="terms">Lancements · démo produit · lisible sans le son</p></div>
+    <div class="row reveal"><img class="svc-img" src="videos/burglary-cover.jpg" alt="" loading="lazy"><h3>Films IA</h3><p>Des histoires avec de vrais personnages, de vrais décors et une chute.</p><p class="terms">Personnage identique d'une scène à l'autre · vos produits reconnaissables · sans studio</p></div>
+    <div class="row reveal"><img class="svc-img" src="videos/xgimi-mogo-4-cover.jpg" alt="" loading="lazy"><h3>Stratégie créa</h3><p>Ce qui décide de la performance, avant même l'image.</p><p class="terms">Personas · angles · plan de test et lecture des résultats</p></div>
   </div>
   <div class="svc-foot"><p>Ancien traffic manager, j'ai géré 260 K€ par an sur Meta et Google. Chaque vidéo est pensée pour être testée, pas seulement pour être belle.</p><a class="btn" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-services" data-goatcounter-title="WhatsApp (services) fr">Demander un devis</a></div>
 </section>
@@ -432,6 +471,8 @@ document.querySelectorAll('.play').forEach(function(b){
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting&&links[x.target.id]){for(var k in links)links[k].classList.remove('on');links[x.target.id].classList.add('on');}})},{rootMargin:'-45% 0px -50% 0px'});
   document.querySelectorAll('main > section[id]').forEach(function(s){io.observe(s)});
 })();
+
+(function(){var b=document.querySelector('.bar');if(!b)return;function f(){b.classList.toggle('scrolled',window.scrollY>8)}window.addEventListener('scroll',f,{passive:true});f();})();
 
 </script>
 </body>
