@@ -144,6 +144,13 @@ section>*{max-width:1200px;margin-left:auto;margin-right:auto}
 .proof-nums .cr-n{font-size:clamp(1.4rem,2.6vw,2rem)}
 .proof-card p{font-size:.92rem;font-weight:300}
 @media (max-width:860px){.meta-proof{grid-template-columns:1fr}}
+.sv{background:var(--card)}
+.sv-head{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;margin-bottom:2.5rem}
+.sv-head img{width:300px;height:auto}
+.sv-head .section-title{margin-bottom:1rem}
+.sv-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.2rem;align-items:start}
+.grid-v3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;max-width:900px}
+@media (max-width:860px){.sv-head{grid-template-columns:1fr;gap:1.2rem}.sv-head img{width:220px}.sv-grid{grid-template-columns:1fr 1fr}.sv-main{grid-column:1/-1}.grid-v3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* CATEGORIES */
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1rem}
 .cat{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;background:var(--card);transition:border-color .3s,transform .3s var(--ease)}
@@ -296,7 +303,7 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 <body>
 <nav>
   <a href="#top" class="nav-logo">6<span>mao</span></a>
-  <ul class="nav-links"><li><a href="#realisations">Réalisations</a></li><li><a href="#services">Services</a></li><li><a href="#offres">Offres</a></li><li><a href="#about">Qui je suis</a></li></ul>
+  <ul class="nav-links"><li><a href="#son-video">Son-Vidéo</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#services">Services</a></li><li><a href="#offres">Offres</a></li><li><a href="#about">Qui je suis</a></li></ul>
   <div class="nav-right">
     <div class="lang-switch"><a href="/portfolio-ia/" class="lang-link is-current" hreflang="fr" aria-current="page">FR</a><span aria-hidden="true">/</span><a href="/portfolio-ia/en/" class="lang-link" hreflang="en">EN</a><span aria-hidden="true">/</span><a href="/portfolio-ia/es/" class="lang-link" hreflang="es">ES</a></div>
     <a href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" class="nav-icon" aria-label="WhatsApp" data-goatcounter-click="clic-whatsapp-nav" data-goatcounter-title="WhatsApp (nav) fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.71.97.99-3.62-.24-.37a9.8 9.8 0 1 1 8.33 4.6zm8.36-18.16A11.76 11.76 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L.1 24l6.39-1.68a11.8 11.8 0 0 0 5.55 1.41h.01c6.53 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.47-8.37z"/></svg></a>
@@ -324,17 +331,25 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
     <div class="stat"><span class="stat-number">194</span><span class="stat-label">Ventes avec une seule vidéo</span></div>
     <div class="stat"><span class="stat-number">2,61 €</span><span class="stat-label">Coût par achat sur cette vidéo</span></div>
   </div>
-  <div class="hero-xp">
-    <img src="img/son-video.png" alt="Son-Vidéo.com" width="240" height="34">
-    <p class="xp-text">Deux ans chez <strong>Son-Vidéo.com</strong>, leader français de la hi-fi et du home-cinéma : traffic manager, <strong>260 K€ par an</strong> sur Meta et Google, et production des pubs vidéo IA en interne.</p>
-    <p class="xp-quote">« Merci Thomas Simão pour l'apprentissage, les conseils sont bien appliqués. »<span>Luc Lelièvre, Responsable Communication chez Son-Vidéo.com, sur LinkedIn</span></p>
-  </div>
-  <div class="hero-xp hero-client">
-    <span class="client-name">Banque BCP</span>
-    <p class="xp-text">Film des vœux 2027 du Directoire, diffusé aux collaborateurs de la banque.</p>
-    <p class="xp-quote">« Vous avez réalisé un travail remarquable, et le résultat est à la hauteur de nos attentes. Le Directoire et nous-mêmes sommes très satisfaits du résultat. Les collaborateurs ont également beaucoup apprécié la vidéo. »<span>Direction des Ressources Humaines et de la Communication, Banque BCP</span></p>
-  </div>
 </header>
+
+<section class="sv" id="son-video">
+  <div class="sv-head">
+    <img src="img/son-video.png" alt="Son-Vidéo.com" width="300" height="42">
+    <div>
+      <div class="section-label">Expérience</div>
+      <h2 class="section-title">Deux ans chez Son-Vidéo.com</h2>
+      <p class="intro">Leader français de la hi-fi et du home-cinéma. Traffic manager avec <strong>260 K€ par an</strong> sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads.</p>
+    </div>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-main">
+      <article class="vcard reveal"><button class="vwrap h thumb" data-yt="yYmcGXhiPa4" aria-label="Lire la vidéo : Lancement des Soldes, Son-Vidéo.com"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Meta Ads · Soldes</div><h3>Lancement des Soldes</h3><p>Une vidéo simple, des produits fidèles et une offre visible dès la première seconde. C'est l'offre qui a fait la vente.</p><div class="perf"><div><span class="pn">194</span><span class="pl">Achats</span></div><div><span class="pn">2,61 €</span><span class="pl">Coût / achat</span></div><div><span class="pn">1,27 %</span><span class="pl">Taux de clic</span></div></div></div></article>
+    </div>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9 %</span><span class="pl">Taux de clic</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div></article>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:16</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div></article>
+  </div>
+</section>
 
 <section class="work" id="realisations">
   <div class="section-label">Réalisations</div>
@@ -346,23 +361,15 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
   </div>
 
   <div class="block" id="meta">
-    <div class="block-head"><span class="cat-n">01</span><h3 class="block-title">Meta Ads</h3><p>Formats verticaux pour le fil et les stories : accroche dans les premières secondes, produit au centre, une seule cible.</p></div>
-    <div class="grid-v5">
-      <article class="vcard reveal"><button class="vwrap v thumb" data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9 %</span><span class="pl">Taux de clic</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div></article>
-      <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:16</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div></article>
+    <div class="block-head"><span class="cat-n">01</span><h3 class="block-title">Meta Ads</h3><p>Formats verticaux pour le fil et les stories : accroche dans les premières secondes, produit au centre, une seule cible. Les pubs Son-Vidéo.com sont présentées plus haut.</p></div>
+    <div class="grid-v3">
+      
+      
       <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/duolingo-spec.mp4" aria-label="Lire la vidéo : Duolingo · 3 years in Spain"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:24</span></button><div class="vinfo"><div class="vtag spec">Spec ad · Concept</div><h3>Duolingo · 3 years in Spain</h3><p>Trois ans en Espagne sans parler espagnol, puis 5 minutes par jour. Le format de l'app devient la pub.</p></div></article>
       <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/denim-jacket.mp4" aria-label="Lire la vidéo : Denim Jacket"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:22</span></button><div class="vinfo"><div class="vtag">Mode · De la photo au film</div><h3>Denim Jacket</h3><p>Une simple photo de produit transformée en plan de cinéma.</p></div></article>
       <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/tri-for-fun.mp4" aria-label="Lire la vidéo : Tri For Fun"><img src="videos/tri-for-fun-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:10</span></button><div class="vinfo"><div class="vtag">Commerce local · En cours</div><h3>Tri For Fun</h3><p>Une boutique de triathlon à Barcelone : maquette 3D, puis IA. Le magasin reste reconnaissable.</p></div></article>
     </div>
   
-    <div class="meta-proof reveal">
-      <article class="vcard"><button class="vwrap h thumb" data-yt="yYmcGXhiPa4" aria-label="Lire la vidéo : Lancement des Soldes, Son-Vidéo.com"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads · Son-Vidéo.com</div><h3>Lancement des Soldes</h3><p>Les produits Son-Vidéo reproduits fidèlement, et les soldes visibles dès la première seconde.</p></div></article>
-      <div class="proof-card">
-        <span class="case-k">Ce que montrent les chiffres</span>
-        <div class="proof-nums"><div><span class="cr-n">194</span><span class="cr-l">achats</span></div><div><span class="cr-n">2,61 €</span><span class="cr-l">coût par achat</span></div><div><span class="cr-n">1,27 %</span><span class="cr-l">taux de clic</span></div></div>
-        <p>Une vidéo simple, des produits fidèles à la réalité et une offre claire au bon moment. Pendant les soldes, c'est l'offre qui a fait la vente, pas la mise en scène. C'est pour ça que chaque créa commence par l'offre et l'angle.</p>
-      </div>
-    </div>
   </div>
 
   <div class="block" id="motion">
@@ -404,22 +411,18 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
   <div class="offers offers-3"><div class="offer offer-pilot reveal" style="position:relative">
   <span class="tier-badge">Pour commencer</span>
   <div class="offer-head"><span class="offer-kicker">01</span><h3>Le Pilote</h3><p class="offer-for">Pour tester sans risque</p></div>
-  <div class="price">390 €</div>
   <ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 créa vidéo Meta Ads de 15 à 30 s</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 accroches pour tester laquelle marche</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Brief, angle et script validés avant de produire</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Livraison en 7 jours, 1 série de corrections</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Si la vidéo ne vous plaît pas, je la refais</span></li></ul>
-  <p class="offer-note">Déduit de votre premier mois si vous continuez.</p>
-  <a class="btn btn-primary" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pilote%20%C3%A0%20390%20%E2%82%AC." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Offre Pilote fr">Commencer par un Pilote</a>
+  
+  <a class="btn btn-primary" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pilote." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Offre Pilote fr">Demander un devis</a>
 </div><div class="offer reveal">
   <div class="offer-head"><span class="offer-kicker">02</span><h3>L'abonnement</h3><p class="offer-for">Pour publier et tester chaque mois</p></div>
-  <div class="price">dès 490 €<small style="font-size:.9rem;color:#a89e90"> /mois</small></div>
   <ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 à 4 vidéos par mois, 2 à 3 accroches chacune</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan mensuel de ce qui a marché</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>En option : gestion de vos pubs Meta</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engagement 3 mois, crédits IA inclus</span></li></ul>
-  <a class="btn btn-outline" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27aimerais%20en%20savoir%20plus%20sur%20l%27abonnement%20mensuel." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Offre mensuelle fr">Voir les formules</a>
+  <a class="btn btn-outline" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27aimerais%20en%20savoir%20plus%20sur%20l%27abonnement%20mensuel." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Offre mensuelle fr">Demander un devis</a>
 </div><div class="offer offer-custom reveal">
   <div class="offer-head"><span class="offer-kicker">03</span><h3>Sur mesure</h3><p class="offer-for">Entreprises et projets ponctuels</p></div>
-  <div class="price">dès 950 €</div>
-  <p>Film de marque, motion design, lancement produit, vidéo interne, événement. Devis sous 24 h, acompte de 40 %, planning validé avant de commencer.</p>
+  <p>Film de marque, motion design, lancement produit, vidéo interne, événement. Devis sous 24 h, planning validé avant de commencer.</p>
   <a class="btn btn-outline" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27ai%20un%20projet%20vid%C3%A9o%20sur%20mesure%20pour%20mon%20entreprise." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-surmesure" data-goatcounter-title="Offre sur mesure fr">En parler</a>
 </div></div>
-  <p class="options">Options : vidéo supplémentaire 190 € · 3 accroches en plus 60 € · version verticale 60 € · sous-titres FR, EN, ES 40 €.</p>
 </section>
 
 <section class="method" id="methode">
