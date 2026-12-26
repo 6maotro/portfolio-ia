@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/svg+xml" href="https://6maotro.github.io/portfolio-ia/favicon.svg">
-<title>Thomas Simão · Pubs vidéo storytelling</title>
-<meta name="description" content="Pubs vidéo qui racontent une histoire, réalisées en IA à partir de vraies images. Par un ancien traffic manager (260 K€/an sur Meta). Pour restaurants, commerces, marques et entreprises. Barcelone et à distance.">
+<link rel="icon" type="image/png" href="https://6maotro.github.io/portfolio-ia/img/favicon-64.png"><link rel="apple-touch-icon" href="https://6maotro.github.io/portfolio-ia/img/apple-touch-icon.png">
+<title>6mao · Créas Meta Ads et vidéos IA</title>
+<meta name="description" content="6mao : créas Meta Ads, motion design et vidéos IA. Par Thomas Simão, ancien traffic manager (260 K€ par an gérés sur Meta et Google). Pour les marques e-commerce, les commerces et les agences.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://6maotro.github.io/portfolio-ia/">
-<meta property="og:title" content="Des pubs vidéo qui racontent une histoire, et qui vendent.">
-<meta property="og:description" content="Pubs vidéo qui racontent une histoire, réalisées en IA à partir de vraies images. Par un ancien traffic manager (260 K€/an sur Meta). Pour restaurants, commerces, marques et entreprises. Barcelone et à distance.">
-<meta property="og:image" content="https://i.ytimg.com/vi/HtusLnK7Lug/maxresdefault.jpg">
+<meta property="og:title" content="6mao · Des créas Meta Ads en IA, pensées pour vendre.">
+<meta property="og:description" content="6mao : créas Meta Ads, motion design et vidéos IA. Par Thomas Simão, ancien traffic manager (260 K€ par an gérés sur Meta et Google). Pour les marques e-commerce, les commerces et les agences.">
+<meta property="og:image" content="https://6maotro.github.io/portfolio-ia/videos/showreel.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="fr" href="https://6maotro.github.io/portfolio-ia/"><link rel="alternate" hreflang="en" href="https://6maotro.github.io/portfolio-ia/en/"><link rel="alternate" hreflang="es" href="https://6maotro.github.io/portfolio-ia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,6 +85,34 @@ section>*{max-width:1200px;margin-left:auto;margin-right:auto}
 .section-title{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.02em;line-height:1.08;margin-bottom:2.5rem}
 .intro{color:var(--muted);max-width:1200px;padding-right:max(0px,calc(100% - 640px));margin-top:-1.5rem;margin-bottom:2.5rem;font-weight:300}
 .sub-title{font-family:'JetBrains Mono',monospace;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin:3rem auto 1.2rem;font-weight:500}
+
+/* LOCAL VIDEO */
+.vwrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;display:block}
+.vwrap.h video{object-fit:contain}
+.grid-v5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.grid-h .feature{grid-column:1/-1}
+.grid-v4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.vtag.spec{color:var(--muted)}
+/* EXPERIENCE BAND */
+.hero-xp{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:1.2rem 2.5rem;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.3rem 1.6rem}
+.hero-xp img{height:34px;width:auto;display:block}
+.xp-text{font-size:.88rem;color:var(--ink2)}
+.xp-text strong{color:var(--fg);font-weight:600}
+.xp-quote{grid-column:1/-1;border-top:1px solid var(--border);padding-top:1rem;font-size:.9rem;color:var(--ink2);font-style:italic}
+.xp-quote span{font-style:normal;color:var(--muted);font-size:.78rem;display:block;margin-top:.25rem}
+.about-head{display:flex;align-items:center;gap:1.2rem;margin-bottom:2.5rem}
+.about-head .section-title{margin-bottom:0}
+.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:1px solid var(--border);flex-shrink:0}
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.service{background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:1.6rem;display:flex;flex-direction:column;gap:.7rem}
+.service h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:1.6rem;line-height:1.1}
+.service p{font-size:.88rem;color:var(--muted)}
+.service ul{list-style:none;display:flex;flex-direction:column;gap:.4rem;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--border)}
+.service li{font-size:.8rem;display:flex;gap:.45rem;align-items:flex-start}
+.service li svg{flex-shrink:0;margin-top:.15rem;color:var(--accent-ink)}
+.who{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem;align-items:center}
+.who-label{font-family:'JetBrains Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin-right:.4rem}
 
 /* SECTORS */
 .sectors-sec{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
@@ -194,7 +222,8 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 @media (max-width:1100px){
   .offers{grid-template-columns:1fr 1fr}.offer-monthly{grid-column:1/-1;order:3}
   .steps{grid-template-columns:repeat(3,1fr)}
-  .sectors{grid-template-columns:repeat(2,1fr)}
+  .sectors,.services{grid-template-columns:repeat(2,1fr)}
+  .grid-v4,.grid-v5{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nav-links{display:none}
 }
 @media (max-width:860px){
@@ -202,12 +231,13 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
   section{padding:4.5rem 16px}
   .hero{grid-template-columns:1fr;padding:6.5rem 16px 3rem;gap:2rem}
   .hero-stats{grid-template-columns:1fr;gap:1rem}
+  .hero-xp{grid-template-columns:1fr;padding:1.2rem}
   .grid-h{grid-template-columns:1fr}
   .grid-v{grid-template-columns:repeat(2,1fr)}
   .behind{padding-left:16px;padding-right:16px}
   .offers,.tiers{grid-template-columns:1fr}.offer-monthly{order:0}
   .steps{grid-template-columns:1fr}
-  .sectors{grid-template-columns:1fr}
+  .sectors,.services{grid-template-columns:1fr}
   .behind,.about-grid{grid-template-columns:1fr;gap:2rem}
   .chars{grid-template-columns:repeat(2,1fr)}
   .end{padding:5rem 16px}
@@ -220,8 +250,8 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 </head>
 <body>
 <nav>
-  <a href="#top" class="nav-logo">T.<span>Simão</span></a>
-  <ul class="nav-links"><li><a href="#realisations">Réalisations</a></li><li><a href="#offres">Offres</a></li><li><a href="#methode">Méthode</a></li><li><a href="#about">Qui je suis</a></li></ul>
+  <a href="#top" class="nav-logo">6<span>mao</span></a>
+  <ul class="nav-links"><li><a href="#realisations">Réalisations</a></li><li><a href="#services">Services</a></li><li><a href="#offres">Offres</a></li><li><a href="#methode">Méthode</a></li><li><a href="#about">Qui je suis</a></li></ul>
   <div class="nav-right">
     <div class="lang-switch"><a href="/portfolio-ia/" class="lang-link is-current" hreflang="fr" aria-current="page">FR</a><span aria-hidden="true">/</span><a href="/portfolio-ia/en/" class="lang-link" hreflang="en">EN</a><span aria-hidden="true">/</span><a href="/portfolio-ia/es/" class="lang-link" hreflang="es">ES</a></div>
     <a href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" class="nav-icon" aria-label="WhatsApp" data-goatcounter-click="clic-whatsapp-nav" data-goatcounter-title="WhatsApp (nav) fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.71.97.99-3.62-.24-.37a9.8 9.8 0 1 1 8.33 4.6zm8.36-18.16A11.76 11.76 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L.1 24l6.39-1.68a11.8 11.8 0 0 0 5.55 1.41h.01c6.53 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.47-8.37z"/></svg></a>
@@ -232,74 +262,116 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 
 <header class="hero" id="top">
   <div class="hero-text">
-    <div class="hero-badge">Disponible pour de nouveaux projets</div>
-    <h1>Des pubs vidéo qui racontent une histoire,<br><em>et qui vendent.</em></h1>
-    <p class="hero-sub">Je réalise des pubs vidéo en IA à partir de <strong>vraies images de votre commerce ou de vos produits</strong>. Ancien traffic manager, j'ai géré <strong>260 K€ par an</strong> de publicité sur Meta et Google : chaque histoire est pensée pour accrocher dans les premières secondes et faire agir.</p>
+    <div class="hero-badge">6mao · Disponible pour de nouveaux projets</div>
+    <h1>Des créas Meta Ads en IA,<br><em>pensées pour vendre.</em></h1>
+    <p class="hero-sub">Je suis <strong>6mao</strong> : pubs Meta Ads, motion design et films en IA. Ancien traffic manager, j'ai géré <strong>260 K€ par an</strong> de publicité sur Meta et Google. Chaque créa est construite comme un test : <strong>une cible, un angle, une accroche</strong> qui travaille dans les trois premières secondes.</p>
     <div class="hero-btns">
-      <a class="btn btn-primary" href="#offres" data-goatcounter-click="clic-hero-pilote" data-goatcounter-title="Hero : voir le Pilote fr">Commencer par un Pilote</a>
-      <a class="btn btn-whatsapp" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-hero" data-goatcounter-title="WhatsApp (hero) fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.71.97.99-3.62-.24-.37a9.8 9.8 0 1 1 8.33 4.6zm8.36-18.16A11.76 11.76 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L.1 24l6.39-1.68a11.8 11.8 0 0 0 5.55 1.41h.01c6.53 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.47-8.37z"/></svg>Écrire sur WhatsApp</a>
+      <a class="btn btn-primary" href="#realisations" data-goatcounter-click="clic-hero-realisations" data-goatcounter-title="Hero : réalisations fr">Voir les réalisations</a>
+      <a class="btn btn-whatsapp" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-hero" data-goatcounter-title="WhatsApp (hero) fr">Écrire sur WhatsApp</a>
     </div>
   </div>
   <figure class="hero-film">
-    <div class="vwrap h"><iframe src="https://www.youtube.com/embed/QAkeIHVQco8?rel=0" title="Showreel" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="vwrap h"><video src="videos/showreel.mp4" poster="videos/showreel.jpg" controls playsinline preload="none" title="Showreel"></video></div>
     <figcaption>Showreel · une sélection de mes pubs vidéo IA.</figcaption>
   </figure>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-number">260 K€</span><span class="stat-label">Budget Meta et Google géré par an</span></div>
+    <div class="stat"><span class="stat-number">194</span><span class="stat-label">Ventes avec une seule vidéo</span></div>
+    <div class="stat"><span class="stat-number">2,61 €</span><span class="stat-label">Coût par achat sur cette vidéo</span></div>
+  </div>
+  <div class="hero-xp">
+    <img src="img/son-video.png" alt="Son-Vidéo.com" width="240" height="34">
+    <p class="xp-text">Deux ans chez <strong>Son-Vidéo.com</strong>, leader français de la hi-fi et du home-cinéma : traffic manager, <strong>260 K€ par an</strong> sur Meta et Google, et production des pubs vidéo IA en interne.</p>
+    <p class="xp-quote">« Merci Thomas Simão pour l'apprentissage, les conseils sont bien appliqués. »<span>Luc Lelièvre, Responsable Communication chez Son-Vidéo.com, sur LinkedIn</span></p>
+  </div>
 </header>
 
-<section class="sectors-sec" id="pour-qui">
-  <div class="section-label">Pour qui</div>
-  <h2 class="section-title">Vous vous reconnaissez ?</h2>
-  <div class="sectors"><a class="sector reveal" href="#local"><span class="sector-num">01</span><h3>Restaurants et cafés</h3><p>Donner envie de venir, remplir les jours creux, faire parler du lieu dans le quartier.</p><span class="sector-more">Voir un exemple →</span></a><a class="sector reveal" href="#local"><span class="sector-num">02</span><h3>Boutiques et commerces</h3><p>Transformer votre boutique en décor de film et ramener des clients en magasin.</p><span class="sector-more">Voir un exemple →</span></a><a class="sector reveal" href="#films"><span class="sector-num">03</span><h3>Marques de mode et e-commerce</h3><p>Des pubs qui ressemblent à des courts-métrages, pensées pour Instagram et Meta Ads.</p><span class="sector-more">Voir un exemple →</span></a><a class="sector reveal" href="#offres"><span class="sector-num">04</span><h3>Entreprises</h3><p>Film de marque, vidéo interne, vœux, lancement : un projet sur mesure, sans tournage lourd.</p><span class="sector-more">Voir un exemple →</span></a></div>
+<section class="sectors-sec" id="services">
+  <div class="section-label">Services</div>
+  <h2 class="section-title">Ce que je fais pour vous</h2>
+  <div class="services">
+    <div class="service reveal"><span class="sector-num">01</span><h3>Créas Meta Ads</h3><p>Des pubs vidéo natives pour Facebook et Instagram, qui ne ressemblent pas à des pubs.</p><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plusieurs accroches par vidéo, pour tester</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Formats 9:16, 4:5 et 1:1</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Une créa = une cible = un angle</span></li></ul></div>
+    <div class="service reveal"><span class="sector-num">02</span><h3>Motion design</h3><p>Votre produit, votre site ou votre offre animés, sans tournage.</p><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Typographie animée et démo produit</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lancements, offres, nouveautés</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lisible même sans le son</span></li></ul></div>
+    <div class="service reveal"><span class="sector-num">03</span><h3>Films IA</h3><p>Des histoires avec de vrais personnages, de vrais décors et une chute.</p><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Personnage identique d'une scène à l'autre</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Vos produits et votre lieu reconnaissables</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rendu cinéma, sans studio</span></li></ul></div>
+    <div class="service reveal"><span class="sector-num">04</span><h3>Stratégie créa</h3><p>Ce qui décide de la performance avant même la production.</p><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Personas et problèmes à adresser</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Angles et niveaux de conscience</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plan de test et lecture des résultats</span></li></ul></div>
+  </div>
+  <div class="who"><span class="who-label">Pour</span><span class="chip">Marques e-commerce</span><span class="chip">Marques DTC</span><span class="chip">Commerces et restaurants</span><span class="chip">Agences et studios</span><span class="chip">Entreprises</span></div>
 </section>
 
 <section class="work" id="realisations">
   <div class="section-label">Réalisations</div>
-  <h2 class="section-title">Des histoires avant des produits</h2>
-  <p class="intro">Chaque pub part d'une idée simple, d'un personnage et d'une chute. Le produit arrive au bon moment.</p>
-  <h3 class="sub-title" id="films">Films</h3>
-  <div class="grid-h"><article class="vcard reveal">
-  <div class="vwrap h"><iframe src="https://www.youtube.com/embed/HtusLnK7Lug?rel=0" title="Burglary" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">Storytelling · Mode</div><h3>Burglary</h3><p>Une pub mode jouée comme une comédie, sans un mot.</p></div>
-</article><article class="vcard reveal">
-  <div class="vwrap h"><iframe src="https://www.youtube.com/embed/f2GzZu0G1oU?rel=0" title="Delta Fraternité" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">Storytelling · Mode</div><h3>Delta Fraternité</h3><p>Le héros face à lui-même d'hier : les vêtements portent le message.</p></div>
-</article><article class="vcard reveal">
-  <div class="vwrap h"><iframe src="https://www.youtube.com/embed/rIK84n9P8Ro?rel=0" title="Pecatto" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">Storytelling · Restaurant</div><h3>Pecatto · 6 pecados capitales</h3><p>Une course-poursuite de nuit pour un restaurant de burgers : la police boucle le quartier, et tout se termine autour d'une boîte Pecatto.</p></div>
-</article><article class="vcard reveal">
-  <div class="vwrap h"><iframe src="https://www.youtube.com/embed/yYmcGXhiPa4?rel=0" title="Lancement des Soldes" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Lancement des Soldes</h3><p>194 ventes avec une seule vidéo, à 2,61 € par achat.</p><div class="perf"><div><span class="pn">1,27%</span><span class="pl">CTR</span></div><div><span class="pn">194</span><span class="pl">Achats</span></div><div><span class="pn">2,61 €</span><span class="pl">Coût / achat</span></div></div></div>
-</article></div>
-  <h3 class="sub-title" id="local">Commerces et formats verticaux</h3>
-  <div class="grid-v"><article class="vcard reveal">
-  <div class="vwrap v"><iframe src="https://www.youtube.com/embed/_4kPmt2pZfM?rel=0" title="Tri For Fun" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">Commerce local · En cours</div><h3>Tri For Fun</h3><p>Une boutique de triathlon à Barcelone : maquette 3D, puis IA. Chaque plan est fixé à l'avance et le magasin reste reconnaissable.</p></div>
-</article><article class="vcard reveal">
-  <div class="vwrap v"><iframe src="https://www.youtube.com/embed/Osp8YvP2l5w?rel=0" title="Denim Jacket" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-  <div class="vinfo"><div class="vtag">De la photo au film</div><h3>Denim Jacket</h3><p>Une simple photo de produit transformée en plan de cinéma.</p></div>
+  <h2 class="section-title">Des créas qui accrochent, puis qui vendent</h2>
+  <p class="intro">Meta Ads, motion design et films : des formats variés, une même règle. On doit avoir envie de regarder avant de comprendre que c'est une pub.</p>
+  <h3 class="sub-title" id="meta">Meta Ads et formats verticaux</h3>
+  <div class="grid-v5"><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/elipson.mp4" poster="videos/elipson.jpg" controls playsinline preload="none" title="Elipson Prestige Facet 6B"></video></div>
+  <div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div>
 </article><article class="vcard reveal">
   <div class="vwrap v"><iframe src="https://www.youtube.com/embed/sU1_QpPeSqc?rel=0" title="Cambridge Melomania" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
   <div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9%</span><span class="pl">CTR</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/duolingo-spec.mp4" poster="videos/duolingo-spec.jpg" controls playsinline preload="none" title="Duolingo · 3 years in Spain"></video></div>
+  <div class="vinfo"><div class="vtag spec">Spec ad · Concept</div><h3>Duolingo · 3 years in Spain</h3><p>Trois ans en Espagne sans parler espagnol, puis 5 minutes par jour. Le format de l'app devient la pub.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/denim-jacket.mp4" poster="videos/denim-jacket.jpg" controls playsinline preload="none" title="Denim Jacket"></video></div>
+  <div class="vinfo"><div class="vtag">De la photo au film</div><h3>Denim Jacket</h3><p>Une simple photo de produit transformée en plan de cinéma.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/tri-for-fun.mp4" poster="videos/tri-for-fun.jpg" controls playsinline preload="none" title="Tri For Fun"></video></div>
+  <div class="vinfo"><div class="vtag">Commerce local · En cours</div><h3>Tri For Fun</h3><p>Une boutique de triathlon à Barcelone : maquette 3D, puis IA. Chaque plan est fixé à l'avance et le magasin reste reconnaissable.</p></div>
+</article></div>
+  <h3 class="sub-title" id="motion">Motion design</h3>
+  <p class="intro" style="margin-top:0">Une série pour MesPlaques, plaques d'immatriculation personnalisées : lancement, accroches Meta Ads et démonstration du configurateur.</p>
+  <div class="grid-v4"><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/mesplaques-lancement.mp4" poster="videos/mesplaques-lancement.jpg" controls playsinline preload="none" title="MesPlaques · Lancement"></video></div>
+  <div class="vinfo"><div class="vtag">Motion · Lancement · 25 s</div><h3>MesPlaques · Lancement</h3><p>La plaque comme objet de design : numéro libre, couleurs, homologation, garantie.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/mesplaques-tout-choisi.mp4" poster="videos/mesplaques-tout-choisi.jpg" controls playsinline preload="none" title="MesPlaques · Vous avez tout choisi"></video></div>
+  <div class="vinfo"><div class="vtag">Motion · Meta Ads · 15 s</div><h3>MesPlaques · Vous avez tout choisi</h3><p>Vous avez tout choisi sur votre voiture. Sauf la plaque.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/mesplaques-ads-1.mp4" poster="videos/mesplaques-ads-1.jpg" controls playsinline preload="none" title="MesPlaques · Votre région de cœur"></video></div>
+  <div class="vinfo"><div class="vtag">Motion · Meta Ads · 15 s</div><h3>MesPlaques · Votre région de cœur</h3><p>Accroche par l'identité : le département qu'on affiche sur sa plaque.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap v"><video src="videos/mesplaques-ads-2.mp4" poster="videos/mesplaques-ads-2.jpg" controls playsinline preload="none" title="MesPlaques · 135 €"></video></div>
+  <div class="vinfo"><div class="vtag">Motion · Meta Ads · 15 s</div><h3>MesPlaques · 135 €</h3><p>Accroche par le risque : ce que coûte une plaque non homologuée.</p></div>
+</article></div>
+  <h3 class="sub-title" id="films">Films IA</h3>
+  <div class="grid-h"><article class="vcard reveal feature">
+  <div class="vwrap h"><iframe src="https://www.youtube.com/embed/yYmcGXhiPa4?rel=0" title="Lancement des Soldes" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  <div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Lancement des Soldes</h3><p>194 ventes avec une seule vidéo, à 2,61 € par achat.</p><div class="perf"><div><span class="pn">1,27%</span><span class="pl">CTR</span></div><div><span class="pn">194</span><span class="pl">Achats</span></div><div><span class="pn">2,61 €</span><span class="pl">Coût / achat</span></div></div></div>
+</article><article class="vcard reveal">
+  <div class="vwrap h"><video src="videos/pecatto.mp4" poster="videos/pecatto.jpg" controls playsinline preload="none" title="Pecatto"></video></div>
+  <div class="vinfo"><div class="vtag">Storytelling · Restaurant</div><h3>Pecatto · 6 pecados capitales</h3><p>Une course-poursuite de nuit pour un restaurant de burgers : la police boucle le quartier, et tout se termine autour d'une boîte Pecatto.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap h"><video src="videos/univers-anime.mp4" poster="videos/univers-anime.jpg" controls playsinline preload="none" title="Univers animé"></video></div>
+  <div class="vinfo"><div class="vtag">Film IA · Animation</div><h3>Univers animé</h3><p>Un univers en animation façon jeu vidéo : mêmes personnages d'une scène à l'autre, une seule direction artistique.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap h"><video src="videos/burglary.mp4" poster="videos/burglary.jpg" controls playsinline preload="none" title="Burglary"></video></div>
+  <div class="vinfo"><div class="vtag">Storytelling · Mode</div><h3>Burglary</h3><p>Une pub mode jouée comme une comédie, sans un mot.</p></div>
+</article><article class="vcard reveal">
+  <div class="vwrap h"><video src="videos/delta-fraternite.mp4" poster="videos/delta-fraternite.jpg" controls playsinline preload="none" title="Delta Fraternité"></video></div>
+  <div class="vinfo"><div class="vtag">Storytelling · Mode</div><h3>Delta Fraternité</h3><p>Le héros face à lui-même d'hier : les vêtements portent le message.</p></div>
 </article></div>
 </section>
 
 <section class="offers-sec" id="offres">
   <div class="section-label">Offres</div>
   <h2 class="section-title">Trois façons de travailler ensemble</h2>
-  <div class="offers"><div class="offer offer-pilot reveal">
+  <p class="intro" style="color:#cfc6b8">Vous voulez tester ? Le Pilote. Vous voulez publier chaque mois ? L'abonnement. Vous avez un projet ponctuel ? Le sur-mesure.</p>
+  <div class="offers"><div class="offer offer-pilot reveal" style="position:relative">
+  <span class="tier-badge">Pour commencer</span>
   <div class="offer-head"><span class="offer-kicker">01</span><h3>Le Pilote</h3><p class="offer-for">Pour tester sans risque</p></div>
   <div class="price">390 €</div>
-  <ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 pub vidéo storytelling de 15 à 30 s</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 accroches différentes pour tester laquelle marche</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Brief + séance photos et vidéos sur place à Barcelone</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 série de corrections incluse, livraison en 7 jours</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Si la vidéo ne vous plaît pas, je la refais</span></li></ul>
+  <ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 créa vidéo Meta Ads de 15 à 30 s</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 accroches différentes pour tester laquelle marche</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Brief, angle et script validés avant de produire</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 série de corrections incluse, livraison en 7 jours</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Si la vidéo ne vous plaît pas, je la refais</span></li></ul>
   <p class="offer-note">Déduit de votre premier mois si vous continuez.</p>
   <a class="btn btn-primary" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pilote%20%C3%A0%20390%20%E2%82%AC." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Offre Pilote fr">Commencer par un Pilote</a>
 </div><div class="offer offer-monthly reveal">
   <div class="offer-head"><span class="offer-kicker">02</span><h3>L'abonnement mensuel</h3><p class="offer-for">Engagement 3 mois · Crédits IA inclus</p></div>
-  <div class="tiers"><div class="tier"><h4>Essentiel</h4><p class="tier-for">Restaurants et commerces</p><div class="tier-price">490 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan court chaque mois</span></li></ul></div><div class="tier"><h4>Croissance</h4><p class="tier-for">Pour publier régulièrement</p><div class="tier-price">890 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Calendrier de publication</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan détaillé</span></li></ul></div><div class="tier tier-hl"><span class="tier-badge">Le plus complet</span><h4>Performance</h4><p class="tier-for">Pour vendre en ligne</p><div class="tier-price">1 490 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gestion de vos pubs Meta</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan avec chiffres de vente</span></li></ul><p class="tier-note">Budget publicitaire à part, payé directement à Meta.</p></div></div>
+  <div class="tiers"><div class="tier"><h4>Essentiel</h4><p class="tier-for">Commerces et petites marques</p><div class="tier-price">490 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan court chaque mois</span></li></ul></div><div class="tier"><h4>Croissance</h4><p class="tier-for">Pour publier régulièrement</p><div class="tier-price">890 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Calendrier de publication</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan détaillé</span></li></ul></div><div class="tier tier-hl"><span class="tier-badge">Le plus complet</span><h4>Performance</h4><p class="tier-for">Pour vendre en ligne</p><div class="tier-price">1 490 €<small>/mois</small></div><ul><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 vidéos par mois</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 accroches par vidéo</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gestion de vos pubs Meta</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilan avec chiffres de vente</span></li></ul><p class="tier-note">Budget publicitaire à part, payé directement à Meta.</p></div></div>
   <a class="btn btn-primary" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27aimerais%20en%20savoir%20plus%20sur%20l%27abonnement%20mensuel." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Offre mensuelle fr">En parler</a>
 </div><div class="offer offer-custom reveal">
   <div class="offer-head"><span class="offer-kicker">03</span><h3>Sur mesure</h3><p class="offer-for">Entreprises et projets ponctuels</p></div>
   <div class="price">dès 950 €</div>
-  <p>Film de marque, vidéo interne, vœux, lancement produit, événement. Devis sous 24 h, acompte de 40 %, planning validé avant de commencer.</p>
+  <p>Film de marque, motion design, lancement produit, vidéo interne, événement. Devis sous 24 h, acompte de 40 %, planning validé avant de commencer.</p>
   <a class="btn btn-outline" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20j%27ai%20un%20projet%20vid%C3%A9o%20sur%20mesure%20pour%20mon%20entreprise." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-surmesure" data-goatcounter-title="Offre sur mesure fr">En parler</a>
 </div></div>
   <p class="options">Options : vidéo supplémentaire 190 € · 3 accroches en plus 60 € · version verticale 60 € · sous-titres FR, EN, ES 40 €.</p>
@@ -307,8 +379,8 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 
 <section class="method" id="methode">
   <div class="section-label">Méthode</div>
-  <h2 class="section-title">De votre brief à une pub prête à diffuser</h2>
-  <div class="steps"><div class="step reveal"><span class="step-num">01</span><h3>Le brief</h3><p>30 minutes pour comprendre votre commerce, vos clients et votre objectif.</p></div><div class="step reveal"><span class="step-num">02</span><h3>Les vraies images</h3><p>Je viens chez vous faire des photos et des vidéos : votre lieu et vos produits restent reconnaissables.</p></div><div class="step reveal"><span class="step-num">03</span><h3>L'histoire</h3><p>Une idée, un personnage, une chute. Je vous montre le scénario et l'ambiance avant de produire.</p></div><div class="step reveal"><span class="step-num">04</span><h3>La création</h3><p>Personnages, décors, montage et son. Livraison en 7 jours, une série de corrections incluse.</p></div><div class="step reveal"><span class="step-num">05</span><h3>On améliore</h3><p>On regarde ce qui accroche, on garde ce qui marche et on décline.</p></div></div>
+  <h2 class="section-title">Du brief à une créa prête à tester</h2>
+  <div class="steps"><div class="step reveal"><span class="step-num">01</span><h3>Le brief</h3><p>30 minutes sur votre produit, vos clients, votre offre et vos chiffres actuels.</p></div><div class="step reveal"><span class="step-num">02</span><h3>L'angle</h3><p>Une cible, un problème qu'elle reconnaît, plusieurs accroches à tester.</p></div><div class="step reveal"><span class="step-num">03</span><h3>Le script</h3><p>Le déroulé, les textes à l'écran et l'ambiance, validés avant de produire.</p></div><div class="step reveal"><span class="step-num">04</span><h3>La création</h3><p>IA, motion design, montage et son. Livraison en 7 jours, une série de corrections incluse.</p></div><div class="step reveal"><span class="step-num">05</span><h3>Le test</h3><p>On lit les résultats, on garde ce qui marche et on décline.</p></div></div>
 </section>
 
 <section class="behind" id="coulisses">
@@ -322,11 +394,11 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 
 <section class="about" id="about">
   <div class="section-label">Qui je suis</div>
-  <h2 class="section-title">Thomas Simão</h2>
+  <div class="about-head"><img class="avatar" src="img/logo-6mao.jpg" alt="Logo 6mao" width="84" height="84"><h2 class="section-title">6mao, c'est Thomas Simão</h2></div>
   <div class="about-grid">
-    <div class="about-text"><p>J'ai commencé par piloter des campagnes Google Ads et Meta Ads, chez EasyLounge puis au Groupe Foncier de France. Très vite, j'ai compris que <strong>le contenu était le levier le plus sous-estimé de la publicité</strong>.</p><p>Chez <strong>Son-Vidéo.com</strong>, en tant que Traffic Manager, j'ai géré <strong>260 K€ de budget par an</strong> et produit les vidéos publicitaires en interne avec l'IA.</p><p>Aujourd'hui, je réalise des pubs vidéo storytelling pour des <strong>restaurants, des commerces, des marques et des entreprises</strong>, depuis Barcelone. Je pense chaque vidéo comme un réalisateur et comme un media buyer : elle doit être belle, mais surtout faire agir.</p><p>Je travaille en français, anglais, espagnol et portugais.</p><p class="degree">Master 2 Marketing Digital · ICD Business School · Groupe IGS</p></div>
+    <div class="about-text"><p>J'ai commencé par piloter des campagnes Google Ads et Meta Ads, chez EasyLounge puis au Groupe Foncier de France. Très vite, j'ai compris que <strong>le contenu était le levier le plus sous-estimé de la publicité</strong>.</p><p>Chez <strong>Son-Vidéo.com</strong>, en tant que Traffic Manager, j'ai géré <strong>260 K€ de budget par an</strong> et produit les vidéos publicitaires en interne avec l'IA.</p><p>Aujourd'hui, sous le nom <strong>6mao</strong>, je réalise en entrepreneur individuel des <strong>créas Meta Ads, du motion design et des films en IA</strong> pour des marques e-commerce, des commerces et des agences. Je pense chaque vidéo comme un réalisateur et comme un media buyer : elle doit être belle, mais surtout faire agir.</p><p>Je travaille en français, anglais, espagnol et portugais.</p><p class="degree">Master 2 Marketing Digital · ICD Business School · Groupe IGS</p></div>
     <div>
-      <div class="timeline"><div class="tl-item"><div class="tl-date">2026 · Aujourd'hui</div><div class="tl-role">Réalisateur de pubs vidéo IA · Freelance</div><div class="tl-co">Restaurants, commerces, marques et entreprises</div></div><div class="tl-item"><div class="tl-date">Fév. 2024 · 2026</div><div class="tl-role">Traffic Manager</div><div class="tl-co">Son-Vidéo.com · Ads et création vidéo IA</div></div><div class="tl-item"><div class="tl-date">Sept. 2022 · Sept. 2023</div><div class="tl-role">Chargé Marketing & Communication</div><div class="tl-co">Groupe Foncier de France · SEO, Google Ads</div></div><div class="tl-item"><div class="tl-date">Mars 2022 · Août 2022</div><div class="tl-role">Chargé Webmarketing</div><div class="tl-co">EasyLounge.com · SEO, réseaux sociaux</div></div></div>
+      <div class="timeline"><div class="tl-item"><div class="tl-date">2026 · Aujourd'hui</div><div class="tl-role">Créas Meta Ads et vidéos IA · 6mao (EI)</div><div class="tl-co">Marques e-commerce, commerces et agences</div></div><div class="tl-item"><div class="tl-date">Fév. 2024 · 2026</div><div class="tl-role">Traffic Manager</div><div class="tl-co">Son-Vidéo.com · Ads et création vidéo IA</div></div><div class="tl-item"><div class="tl-date">Sept. 2022 · Sept. 2023</div><div class="tl-role">Chargé Marketing & Communication</div><div class="tl-co">Groupe Foncier de France · SEO, Google Ads</div></div><div class="tl-item"><div class="tl-date">Mars 2022 · Août 2022</div><div class="tl-role">Chargé Webmarketing</div><div class="tl-co">EasyLounge.com · SEO, réseaux sociaux</div></div></div>
       <h3 class="tools-title">Outils</h3>
       <div class="chips"><span class="chip">Higgsfield</span><span class="chip">Seedance</span><span class="chip">Kling</span><span class="chip">Sora</span><span class="chip">Blender</span><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">GA4</span><span class="chip">Looker Studio</span></div>
     </div>
@@ -336,11 +408,11 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 <section class="faq" id="faq">
   <div class="section-label">Questions</div>
   <h2 class="section-title">Ce qu'on me demande souvent</h2>
-  <div class="faq-list"><details class="faq-item"><summary>Faut-il organiser un tournage ?</summary><p>Non. Je viens faire quelques photos et vidéos de votre lieu et de vos produits, le reste est créé en IA. Pas de studio, pas d'acteurs à recruter.</p></details><details class="faq-item"><summary>Est-ce que ça se voit que c'est de l'IA ?</summary><p>Je travaille le grain, la lumière et le jeu pour un rendu cinéma. Et vos vrais produits et votre vrai lieu restent au centre.</p></details><details class="faq-item"><summary>En combien de temps ?</summary><p>7 jours pour un Pilote, après un brief de 30 minutes.</p></details><details class="faq-item"><summary>Je peux utiliser les vidéos partout ?</summary><p>Oui : réseaux sociaux, publicités, site, écran en boutique. Elles vous appartiennent.</p></details></div>
+  <div class="faq-list"><details class="faq-item"><summary>Faut-il organiser un tournage ?</summary><p>Non. Je pars de vos photos et vidéos produits, ou de quelques images de votre lieu. Le reste est créé en IA ou en motion design. Pas de studio, pas d'acteurs à recruter.</p></details><details class="faq-item"><summary>Est-ce que ça se voit que c'est de l'IA ?</summary><p>Je travaille le grain, la lumière et le jeu pour un rendu cinéma. Et vos vrais produits et votre vrai lieu restent au centre.</p></details><details class="faq-item"><summary>En combien de temps ?</summary><p>7 jours pour un Pilote, après un brief de 30 minutes.</p></details><details class="faq-item"><summary>Je peux utiliser les vidéos partout ?</summary><p>Oui : réseaux sociaux, publicités, site, écran en boutique. Elles vous appartiennent.</p></details><details class="faq-item"><summary>Vous gérez aussi les campagnes Meta ?</summary><p>Oui, dans l'offre Performance : je diffuse les créas, je teste les accroches et je fais le bilan avec les chiffres de vente. Le budget publicitaire est payé directement à Meta.</p></details><details class="faq-item"><summary>Pourquoi plusieurs accroches par vidéo ?</summary><p>Parce que les trois premières secondes font l'essentiel de la performance. Tester plusieurs ouvertures sur la même vidéo, c'est le moyen le plus rapide de trouver celle qui vend.</p></details></div>
 </section>
 
 <section class="end">
-  <h2 class="section-title">Racontons l'histoire de votre commerce.</h2>
+  <h2 class="section-title">Parlons de votre prochaine campagne.</h2>
   <p>Une question, une idée, un projet : écrivez-moi, je réponds dans la journée.</p>
   <div class="hero-btns center">
     <a class="btn btn-whatsapp" href="https://wa.me/33612225566?text=Bonjour%20Thomas%2C%20je%20viens%20de%20voir%20ton%20portfolio%20et%20j%27aimerais%20parler%20d%27une%20pub%20vid%C3%A9o." target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp-fin" data-goatcounter-title="WhatsApp (fin) fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.71.97.99-3.62-.24-.37a9.8 9.8 0 1 1 8.33 4.6zm8.36-18.16A11.76 11.76 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.59 5.93L.1 24l6.39-1.68a11.8 11.8 0 0 0 5.55 1.41h.01c6.53 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.47-8.37z"/></svg>WhatsApp</a>
@@ -349,7 +421,7 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
   </div>
 </section>
 
-<footer><span>© 2026 Thomas Simão</span><span>Barcelone · partout à distance</span></footer>
+<footer><span>© 2026 6mao · Thomas Simão, entrepreneur individuel</span><span>À distance · FR · EN · ES · PT</span></footer>
 
 <script>
 (function(){
