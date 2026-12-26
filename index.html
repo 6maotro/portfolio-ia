@@ -151,7 +151,8 @@ section>*{max-width:1200px;margin-left:auto;margin-right:auto}
 .sv-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.2rem;align-items:start}
 .grid-v3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;max-width:900px}
 @media (max-width:860px){.sv-head{grid-template-columns:1fr;gap:1.2rem}.sv-head img{width:220px}.sv-grid{grid-template-columns:1fr 1fr}.sv-main{grid-column:1/-1}.grid-v3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.sv-one{grid-template-columns:minmax(0,760px)}
+.sv-four{grid-template-columns:2fr 1fr 1fr 1fr}
+@media (max-width:860px){.sv-four{grid-template-columns:1fr 1fr}}
 /* CATEGORIES */
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1rem}
 .cat{display:flex;flex-direction:column;gap:.3rem;text-decoration:none;border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;background:var(--card);transition:border-color .3s,transform .3s var(--ease)}
@@ -380,11 +381,7 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
 
   <div class="block" id="films">
     <div class="block-head"><span class="cat-n">03</span><h3 class="block-title">Films IA</h3><p>Des pubs qui se regardent comme des courts-métrages : un personnage, une tension, une chute. Le produit arrive au bon moment.</p></div>
-    <div class="grid-h">
-      <article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/pecatto.mp4" aria-label="Lire la vidéo : Pecatto · 6 pecados capitales"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:31</span></button><div class="vinfo"><div class="vtag">Restaurant</div><h3>Pecatto · 6 pecados capitales</h3><p>Une course-poursuite de nuit pour un restaurant de burgers : la police boucle le quartier, et tout se termine autour d'une boîte Pecatto.</p></div></article>
-      <article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/burglary.mp4" aria-label="Lire la vidéo : Burglary"><img src="videos/burglary-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:33</span></button><div class="vinfo"><div class="vtag">Mode</div><h3>Burglary</h3><p>Une pub mode jouée comme une comédie, sans un mot.</p></div></article>
-      <article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/delta-fraternite.mp4" aria-label="Lire la vidéo : Delta Fraternité"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:29</span></button><div class="vinfo"><div class="vtag">Mode</div><h3>Delta Fraternité</h3><p>Le héros face à lui-même d'hier : les vêtements portent le message.</p></div></article>
-      <article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/univers-anime.mp4" aria-label="Lire la vidéo : Univers animé"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:26</span></button><div class="vinfo"><div class="vtag">Animation</div><h3>Univers animé</h3><p>Un univers façon jeu vidéo : mêmes personnages d'une scène à l'autre, une seule direction artistique.</p></div></article>
+    <div class="grid-h"><article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/burglary.mp4" aria-label="Lire la vidéo : Burglary"><img src="videos/burglary-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:33</span></button><div class="vinfo"><div class="vtag">Mode</div><h3>Burglary</h3><p>Une pub mode jouée comme une comédie, sans un mot.</p></div></article><article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/delta-fraternite.mp4" aria-label="Lire la vidéo : Delta Fraternité"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:29</span></button><div class="vinfo"><div class="vtag">Mode</div><h3>Delta Fraternité</h3><p>Le héros face à lui-même d'hier : les vêtements portent le message.</p></div></article><article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/pecatto.mp4" aria-label="Lire la vidéo : Pecatto · 6 pecados capitales"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:31</span></button><div class="vinfo"><div class="vtag">Restaurant</div><h3>Pecatto · 6 pecados capitales</h3><p>Une course-poursuite de nuit pour un restaurant de burgers : la police boucle le quartier, et tout se termine autour d'une boîte Pecatto.</p></div></article><article class="vcard reveal"><button class="vwrap h thumb" data-src="videos/univers-anime.mp4" aria-label="Lire la vidéo : Univers animé"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:26</span></button><div class="vinfo"><div class="vtag">Animation</div><h3>Univers animé</h3><p>Un univers façon jeu vidéo : mêmes personnages d'une scène à l'autre, une seule direction artistique.</p></div></article>
     </div>
   </div>
 </section>
@@ -395,13 +392,15 @@ footer{display:flex;justify-content:space-between;padding:1.6rem 3rem;border-top
     <div>
       <div class="section-label">Expérience</div>
       <h2 class="section-title">Deux ans chez Son-Vidéo.com</h2>
-      <p class="intro">Leader français de la hi-fi et du home-cinéma. Traffic manager avec <strong>260 K€ par an</strong> sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads. Cambridge Melomania et Elipson, plus haut, viennent de là aussi.</p>
+      <p class="intro">Leader français de la hi-fi et du home-cinéma. Traffic manager avec <strong>260 K€ par an</strong> sur Meta et Google, puis production des pubs vidéo IA en interne : les produits du catalogue reproduits fidèlement, et testés en Meta Ads.</p>
     </div>
   </div>
-  <div class="sv-grid sv-one">
-    <div class="sv-main">
+  <div class="sv-grid sv-four"><div class="sv-main">
       <article class="vcard reveal"><button class="vwrap h thumb" data-yt="yYmcGXhiPa4" aria-label="Lire la vidéo : Lancement des Soldes, Son-Vidéo.com"><img src="videos/soldes-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Meta Ads · Soldes</div><h3>Lancement des Soldes</h3><p>Une vidéo simple, des produits fidèles et une offre visible dès la première seconde. C'est l'offre qui a fait la vente.</p><div class="perf"><div><span class="pn">194</span><span class="pl">Achats</span></div><div><span class="pn">2,61 €</span><span class="pl">Coût / achat</span></div><div><span class="pn">1,27 %</span><span class="pl">Taux de clic</span></div></div></div></article>
     </div>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo</span></button><div class="vinfo"><div class="vtag">Résultat Meta Ads</div><h3>Cambridge Melomania</h3><p>Une animation produit diffusée en publicité.</p><div class="perf"><div><span class="pn">1,9 %</span><span class="pl">Taux de clic</span></div><div><span class="pn">3,12 €</span><span class="pl">Coût / achat</span></div></div></div></article>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:16</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>Elipson Prestige Facet 6B</h3><p>Les soldes en 16 secondes, face caméra : le produit, ce qu'il change, le prix.</p></div></article>
+    <article class="vcard reveal"><button class="vwrap v thumb" data-src="videos/xgimi-mogo-4.mp4" aria-label="Lire la vidéo : XGIMI MoGo 4"><img src="videos/xgimi-mogo-4-cover.jpg" alt="" loading="lazy"><span class="watch">Lire la vidéo · 0:20</span></button><div class="vinfo"><div class="vtag">Meta Ads · Son-Vidéo.com</div><h3>XGIMI MoGo 4</h3><p>Un vidéoprojecteur portable raconté par l'usage : une image géante en pleine nature, sans branchement, puis à la maison.</p></div></article>
   </div>
 </section>
 
