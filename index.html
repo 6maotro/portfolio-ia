@@ -56,7 +56,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1}
 .playing video,.playing iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 /* hero sheet */
-.sheet{height:min(100svh,980px);min-height:640px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr 1.7fr 1fr 1fr 1fr;gap:12px;padding:0 12px}
+.sheet{height:min(100svh,980px);min-height:640px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr 2.3fr 1fr 1fr 1fr;gap:12px;padding:0 12px}
 .col{display:flex;flex-direction:column;gap:12px;margin-top:var(--off,0)}
 .fr{display:block;text-decoration:none;animation:rise .9s var(--ease) both}
 .col:nth-child(2) .fr{animation-delay:.08s}.col:nth-child(4) .fr{animation-delay:.16s}.col:nth-child(5) .fr{animation-delay:.24s}.col:nth-child(6) .fr{animation-delay:.32s}
@@ -102,7 +102,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1}
 .sv-board{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(90px,auto);gap:var(--gap);margin-bottom:var(--gap)}
 .t{background:var(--surface);padding:24px}
 .t-logo{grid-column:1/6;grid-row:span 2;display:flex;align-items:center}
-.t-logo img{width:min(320px,100%)}
+.t-logo img{width:min(320px,100%);height:auto}
 .t-say{grid-column:6/13;grid-row:span 2}
 .t-say h2{font-size:clamp(2rem,1.2rem + 2.2vw,3.25rem);margin-bottom:16px;max-width:none}
 .t-say p{max-width:60ch}
@@ -231,23 +231,47 @@ footer{padding:48px var(--m) 24px}
   .marquee{margin-bottom:40px}.mq img{height:110px}
 }
 
+/* structure */
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:28px;height:64px;padding:0 var(--m);background:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+.brand img{width:32px;height:32px;border-radius:50%}
+.bar ul{display:flex;gap:24px;list-style:none;font-size:var(--small);font-weight:500}
+.bar ul a{text-decoration:none}.bar ul a:hover{color:var(--accent)}
+.bar .langs{font-size:var(--small)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:var(--small)}
+.wm{font-size:clamp(2.6rem,4.6vw,4.6rem)!important;line-height:.95!important}
+.sheet{height:min(calc(100svh - 64px),920px)}
+.col-panel{margin-top:16svh}
+.work{padding-top:140px}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:56px}
+.block{margin-top:72px}
+.block:first-of-type{margin-top:0}
+.block .head{margin-bottom:20px;align-items:baseline}
+.sub{font-size:clamp(1.75rem,1.2rem + 1.6vw,2.75rem);letter-spacing:-.03em}
+.block .head p{max-width:46ch;color:var(--muted)}
+.split{margin-top:96px}
+@media (max-width:820px){
+  .bar ul,.bar .langs{display:none}
+  .shead{display:block}.shead .lead{margin-top:14px;font-size:18px}
+  .block{margin-top:56px}
+  .wm{font-size:9vw!important}
+}
+
 </style>
 <script data-goatcounter="https://thomas6mao.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+<nav class="bar"><a class="brand" href="#top"><img src="img/logo-6mao.jpg" alt="" width="32" height="32">6mao</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#son-video">Son-Vidéo</a></li><li><a href="#offres">Offres</a></li><li><a href="#about">À propos</a></li></ul>
+  <p class="langs"><a href="/portfolio-ia/" aria-current="page">FR</a><a href="/portfolio-ia/en/" hreflang="en">EN</a><a href="/portfolio-ia/es/" hreflang="es">ES</a></p>
+  <a class="btn btn-sm" href="#contact">Me contacter</a></nav>
 <header class="sheet" id="top"><div class="col" style="--off:0px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/cambridge-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">Cambridge Melomania</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/pecatto-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s2">Pecatto</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-ads-1-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">MesPlaques</span></a></div><div class="col" style="--off:-90px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/elipson-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s4">Elipson Prestige Facet 6B</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/burglary-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s1">Burglary</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/xgimi-mogo-4-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s2">XGIMI MoGo 4</span></a></div><div class="col col-panel"><div class="panel">
       <img class="logo" src="img/logo-6mao.jpg" alt="" width="56" height="56">
-      <h1 class="wm">6mao</h1>
-      <p class="say">Des pubs vidéo IA pour Facebook et Instagram. Vos vrais produits, plusieurs accroches à tester, livrées en 7 jours.</p>
+      <h1 class="wm">Des pubs IA qui vendent.</h1>
+      <p class="say">Pour Facebook et Instagram : vos vrais produits, plusieurs accroches à tester, livrées en 7 jours.</p>
       <a class="btn" href="#meta" data-goatcounter-click="clic-hero-realisations" data-goatcounter-title="Hero : réalisations fr">Voir les pubs</a>
-      <p class="links"><a href="#services">Services</a><a href="#son-video">Son-Vidéo</a><a href="#offres">Offres</a><a href="#contact">Contact</a></p>
-      <p class="langs"><a href="/portfolio-ia/" aria-current="page">FR</a><a href="/portfolio-ia/en/" hreflang="en">EN</a><a href="/portfolio-ia/es/" hreflang="es">ES</a></p>
     </div><div class="reel"><button class="play h " data-src="videos/showreel.mp4" aria-label="Lire la vidéo : Showreel 2026"><img src="videos/showreel-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 1:04</span></button><span class="strip s2">Showreel 2026, une minute</span></div></div><div class="col" style="--off:-130px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/duolingo-spec-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">Duolingo</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/delta-fraternite-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s4">Delta Fraternité</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-lancement-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a></div><div class="col" style="--off:-20px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s2">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/univers-anime-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s3">Univers animé</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/denim-jacket-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s4">Denim Jacket</span></a></div><div class="col" style="--off:-70px"><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s1">MesPlaques</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/soldes-cover.jpg" alt="" style="aspect-ratio:16/9"><span class="strip s2">Lancement des Soldes</span></a><a class="fr" href="#realisations" tabindex="-1" aria-hidden="true"><img src="videos/cambridge-cover.jpg" alt="" style="aspect-ratio:9/16"><span class="strip s3">Cambridge Melomania</span></a></div></header>
 <main>
-<section class="work" id="meta">
-  <div class="head"><h2 class="giant">Meta Ads</h2><p class="lead">Des pubs pour le fil Facebook et Instagram : une cible, une accroche, le vrai produit.</p></div>
-  <div class="wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire</span></button><figcaption><span>Cambridge Melomania</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/duolingo-spec.mp4" aria-label="Lire la vidéo : Duolingo, 3 years in Spain"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:24</span></button><figcaption><span>Duolingo</span><span class="soft">Spec ad</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:16</span></button><figcaption><span>Elipson Prestige Facet 6B</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/denim-jacket.mp4" aria-label="Lire la vidéo : Denim Jacket"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:22</span></button><figcaption><span>Denim Jacket</span><span class="soft">De la photo au film</span></figcaption></figure></div>
-</section>
 <section class="split" id="services">
   <div class="split-l reveal">
     <h2 class="zig"><span>Trois accroches,</span><span class="r">un gagnant.</span></h2>
@@ -260,14 +284,16 @@ footer{padding:48px var(--m) 24px}
     <div class="row reveal"><h3>Stratégie créa</h3><p>Ce qui décide de la performance, avant même l'image.</p><p class="terms">Personas · angles · plan de test et lecture des résultats</p></div>
   </div>
 </section>
-<section class="work" id="motion">
-  <div class="head"><h2 class="giant">Motion</h2><p class="lead">Une série pour MesPlaques : un lancement et trois accroches différentes sur le même produit, pour trouver celle qui arrête le scroll.</p></div>
+<section class="work" id="realisations"><div class="shead"><h2 class="giant">Réalisations</h2><p class="lead">Trois types de projets : des pubs Meta Ads, du motion design et des films IA. Cliquez pour lancer une vidéo.</p></div><div class="block" id="meta">
+  <div class="head"><h3 class="sub">Meta Ads</h3><p>Des pubs pour le fil Facebook et Instagram : une cible, une accroche, le vrai produit.</p></div>
+  <div class="wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-yt="sU1_QpPeSqc" aria-label="Lire la vidéo : Cambridge Melomania"><img src="videos/cambridge-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire</span></button><figcaption><span>Cambridge Melomania</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/duolingo-spec.mp4" aria-label="Lire la vidéo : Duolingo, 3 years in Spain"><img src="videos/duolingo-spec-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:24</span></button><figcaption><span>Duolingo</span><span class="soft">Spec ad</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/elipson.mp4" aria-label="Lire la vidéo : Elipson Prestige Facet 6B"><img src="videos/elipson-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:16</span></button><figcaption><span>Elipson Prestige Facet 6B</span><span class="soft">Son-Vidéo.com</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/denim-jacket.mp4" aria-label="Lire la vidéo : Denim Jacket"><img src="videos/denim-jacket-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:22</span></button><figcaption><span>Denim Jacket</span><span class="soft">De la photo au film</span></figcaption></figure></div>
+</div><div class="block" id="motion">
+  <div class="head"><h3 class="sub">Motion</h3><p>Une série pour MesPlaques : un lancement et trois accroches différentes sur le même produit, pour trouver celle qui arrête le scroll.</p></div>
   <div class="wall"><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-lancement.mp4" aria-label="Lire la vidéo : MesPlaques, le lancement"><img src="videos/mesplaques-lancement-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:25</span></button><figcaption><span>Le lancement</span><span class="soft">25 s</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-tout-choisi.mp4" aria-label="Lire la vidéo : MesPlaques, « Vous avez tout choisi »"><img src="videos/mesplaques-tout-choisi-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« Vous avez tout choisi »</span><span class="soft">Accroche 1</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-ads-1.mp4" aria-label="Lire la vidéo : MesPlaques, « Votre région de cœur »"><img src="videos/mesplaques-ads-1-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« Votre région de cœur »</span><span class="soft">Accroche 2</span></figcaption></figure><figure class="w reveal" style="--ar:0.5625"><button class="play v " data-src="videos/mesplaques-ads-2.mp4" aria-label="Lire la vidéo : MesPlaques, « 135 € »"><img src="videos/mesplaques-ads-2-cover.jpg" alt="" loading="lazy" width="720" height="1280"><span class="tag">Lire · 0:15</span></button><figcaption><span>« 135 € »</span><span class="soft">Accroche 3</span></figcaption></figure></div>
-</section>
-<section class="work" id="films">
-  <div class="head"><h2 class="giant">Films IA</h2><p class="lead">Des pubs qui se regardent comme des courts-métrages : un personnage, une tension, une chute.</p></div>
+</div><div class="block" id="films">
+  <div class="head"><h3 class="sub">Films IA</h3><p>Des pubs qui se regardent comme des courts-métrages : un personnage, une tension, une chute.</p></div>
   <div class="wall"><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/burglary.mp4" aria-label="Lire la vidéo : Burglary"><img src="videos/burglary-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:33</span></button><figcaption><span>Burglary</span><span class="soft">Mode</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/delta-fraternite.mp4" aria-label="Lire la vidéo : Delta Fraternité"><img src="videos/delta-fraternite-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:29</span></button><figcaption><span>Delta Fraternité</span><span class="soft">Mode</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/pecatto.mp4" aria-label="Lire la vidéo : Pecatto, 6 pecados capitales"><img src="videos/pecatto-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:31</span></button><figcaption><span>Pecatto, 6 pecados capitales</span><span class="soft">Restaurant</span></figcaption></figure><figure class="w reveal" style="--ar:1.7778"><button class="play h " data-src="videos/univers-anime.mp4" aria-label="Lire la vidéo : Univers animé"><img src="videos/univers-anime-cover.jpg" alt="" loading="lazy" width="1280" height="720"><span class="tag">Lire · 0:26</span></button><figcaption><span>Univers animé</span><span class="soft">Animation</span></figcaption></figure></div>
-</section>
+</div></section>
 <section class="sv" id="son-video">
   <div class="sv-board">
     <div class="t t-logo reveal"><img src="img/son-video.png" alt="Son-Vidéo.com" width="300" height="42"></div>
