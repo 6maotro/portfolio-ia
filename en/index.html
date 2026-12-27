@@ -289,6 +289,54 @@ body{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){.gc,.pane,.lb-in{animation:none}}
 
+/* phone pass */
+.menu-btn,.pcards{display:none}
+@media (max-width:820px){
+/* bar: full width, menu sheet */
+.bar{top:10px;margin-top:10px;padding:6px 6px 6px 12px;gap:8px;flex-wrap:wrap}
+.bar .btn-sm{margin-left:auto}
+.menu-btn{display:grid;place-items:center;align-content:center;gap:5px;width:40px;height:40px;border-radius:50%;background:var(--surface)}
+.menu-btn span{display:block;width:16px;height:1.8px;border-radius:2px;background:var(--ink);transition:transform .45s var(--ease)}
+.bar.open .menu-btn span:first-child{transform:translateY(3.4px) rotate(45deg)}
+.bar.open .menu-btn span:last-child{transform:translateY(-3.4px) rotate(-45deg)}
+.bar ul{display:none;width:100%;flex-direction:column;gap:2px;padding:6px 0 4px;order:9}
+.bar.open ul{display:flex}
+.bar.open{border-radius:26px}
+.bar ul a{padding:13px 14px;font-size:17px;border-radius:14px}
+.bar.open .langs{display:flex;order:10;width:100%;padding:4px 8px 8px;font-size:15px;gap:6px}
+/* hero: grid shows, pane overlaps its lower part */
+.hero2{padding:72px 0 8px}
+.grid6{height:520px}
+.pane{margin:-170px auto 0;width:calc(100% - 20px);border-radius:32px;padding:6px}
+.pane-in{border-radius:27px;padding:28px 20px 24px}
+.pane h1{font-size:2.05rem;line-height:1.02}
+.pane .say{font-size:15.5px;margin:14px auto 22px}
+.pane .ctas{flex-direction:column;align-items:stretch;gap:8px}
+.pane .btn{justify-content:space-between}
+/* swipeable rows */
+.svc,.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.svc::-webkit-scrollbar,.steps::-webkit-scrollbar{display:none}
+.svc .row{flex:0 0 78%;scroll-snap-align:start}
+.steps li{flex:0 0 70%;scroll-snap-align:start;padding:24px 20px}
+.steps li::before{margin-bottom:18px}
+/* offers as stacked cards */
+.ptable{display:none}
+.pcards{display:flex;flex-direction:column;gap:12px}
+.pc{background:var(--surface);border-radius:28px;padding:24px 22px}
+.pc-pick{background:var(--accent-soft);box-shadow:inset 0 0 0 2px var(--accent)}
+.pc h3{font-size:24px;letter-spacing:-.03em;margin-bottom:12px}
+.pc-pick h3{color:var(--accent)}
+.pc dl div{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:10px 0}
+.pc dl div+div{box-shadow:inset 0 1px 0 rgba(0,0,0,.07)}
+.pc dt{color:var(--soft);font-size:13px}
+.pc dd{font-size:15px}
+.pc .btn{margin-top:16px;width:100%;justify-content:space-between}
+.stitle{font-size:2.3rem}
+.band{padding-top:80px}
+}
+.playing.p45{aspect-ratio:4/5}
+@media (max-width:820px){.reel.p45 .loop{aspect-ratio:4/5}.mr .shell{padding:6px}}
+
 </style>
 <script data-goatcounter="https://thomas6mao.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -296,7 +344,7 @@ body{font-size:16px}
 <nav class="bar"><a class="brand" href="#top"><img src="../img/logo-6mao.jpg" alt="" width="28" height="28">6mao</a>
   <ul><li><a href="#services">Services</a></li><li><a href="#realisations">Work</a></li><li><a href="#son-video">Experience</a></li><li><a href="#offres">Offers</a></li><li><a href="#about">About</a></li></ul>
   <p class="langs"><a href="/portfolio-ia/" hreflang="fr">FR</a><a href="/portfolio-ia/en/" aria-current="page">EN</a><a href="/portfolio-ia/es/" hreflang="es">ES</a></p>
-  <a class="btn btn-sm" href="#contact">Contact me<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></nav>
+  <a class="btn btn-sm" href="#contact">Contact me<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a><button class="menu-btn" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></nav>
 <header class="hero2" id="top">
   <div class="grid6"><div class="gc" style="--off:-40px"><button class="th" data-yt="sU1_QpPeSqc" aria-label="Play video: Cambridge Melomania"><img src="../videos/cambridge-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-pont.mp4" aria-label="Play video: AI clip, under the bridge"><img src="../img/thumbs/pont.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/pecatto.mp4" aria-label="Play video: Pecatto, 6 pecados capitales"><img src="../videos/pecatto-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/clip-hall.mp4" aria-label="Play video: AI clip, the lobby"><img src="../img/thumbs/hall.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/mesplaques-ads-1.mp4" aria-label="Play video: MesPlaques, “Your favourite region”"><img src="../videos/mesplaques-ads-1-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button></div><div class="gc" style="--off:-160px"><button class="th" data-src="../videos/clip-neige.mp4" aria-label="Play video: AI clip, in the snow"><img src="../img/thumbs/neige.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/elipson.mp4" aria-label="Play video: Elipson Prestige Facet 6B"><img src="../videos/elipson-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/burglary.mp4" aria-label="Play video: Burglary"><img src="../videos/burglary-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/clip-bande.mp4" aria-label="Play video: AI clip, the crew"><img src="../img/thumbs/bande.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/xgimi-mogo-4.mp4" aria-label="Play video: XGIMI MoGo 4"><img src="../videos/xgimi-mogo-4-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button></div><div class="gc" style="--off:-90px"><button class="th" data-src="../videos/duolingo-spec.mp4" aria-label="Play video: Duolingo, 3 years in Spain"><img src="../videos/duolingo-spec-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-truck.mp4" aria-label="Play video: AI clip, the monster truck"><img src="../img/thumbs/truck.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/delta-fraternite.mp4" aria-label="Play video: Delta Fraternité"><img src="../videos/delta-fraternite-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/burglary.mp4" aria-label="Play video: Burglary"><img src="../img/thumbs/laverie.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"><span class="nm">Burglary</span></button><button class="th" data-src="../videos/duolingo-spec.mp4" aria-label="Play video: Duolingo, 3 years in Spain"><img src="../videos/duolingo-spec-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-truck.mp4" aria-label="Play video: AI clip, the monster truck"><img src="../img/thumbs/truck.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button></div><div class="gc" style="--off:-210px"><button class="th" data-src="../videos/clip-montage.mp4" aria-label="Play video: In the edit"><img src="../img/thumbs/montage.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/mesplaques-lancement.mp4" aria-label="Play video: MesPlaques, the launch"><img src="../videos/mesplaques-lancement-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-boutique.mp4" aria-label="Play video: Tri For Fun, the shop"><img src="../img/thumbs/boutique.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"><span class="nm">Tri For Fun</span></button><button class="th" data-src="../videos/univers-anime.mp4" aria-label="Play video: Animated world"><img src="../videos/univers-anime-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/clip-montage.mp4" aria-label="Play video: In the edit"><img src="../img/thumbs/montage.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/mesplaques-lancement.mp4" aria-label="Play video: MesPlaques, the launch"><img src="../videos/mesplaques-lancement-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button></div><div class="gc" style="--off:-60px"><button class="th" data-src="../videos/mesplaques-tout-choisi.mp4" aria-label="Play video: MesPlaques, “You chose everything”"><img src="../videos/mesplaques-tout-choisi-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/delta-fraternite.mp4" aria-label="Play video: Delta Fraternité"><img src="../img/thumbs/delta-cour.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"><span class="nm">Delta Fraternité</span></button><button class="th" data-src="../videos/denim-jacket.mp4" aria-label="Play video: Denim Jacket"><img src="../videos/denim-jacket-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-iphone.mp4" aria-label="Play video: Back Market, spec ad"><img src="../img/thumbs/iphone.jpg" alt="" style="aspect-ratio:1/1" loading="lazy"><span class="nm">Back Market</span></button></div><div class="gc" style="--off:-130px"><button class="th" data-src="../videos/univers-anime.mp4" aria-label="Play video: Animated world"><img src="../videos/univers-anime-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/mesplaques-ads-2.mp4" aria-label="Play video: MesPlaques, “€135”"><img src="../videos/mesplaques-ads-2-cover.jpg" alt="" style="aspect-ratio:9/16" loading="lazy"></button><button class="th" data-src="../videos/clip-pont.mp4" aria-label="Play video: AI clip, under the bridge"><img src="../img/thumbs/pont.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-yt="yYmcGXhiPa4" aria-label="Play video: Sales launch"><img src="../videos/soldes-cover.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button><button class="th" data-src="../videos/clip-neige.mp4" aria-label="Play video: AI clip, in the snow"><img src="../img/thumbs/neige.jpg" alt="" style="aspect-ratio:16/9" loading="lazy"></button></div></div>
   <div class="pane"><div class="pane-in">
@@ -354,6 +402,7 @@ body{font-size:16px}
     <div class="pr" role="row"><span role="rowheader">Also</span><span class="pick" role="cell">Remade if you don't like it</span><span role="cell">Monthly report, Meta ads management as an option</span><span role="cell">Brief and script approved before production</span></div>
     <div class="pr pb" role="row"><span></span><span class="pick"><a class="btn btn-ink" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%27m%20interested%20in%20the%20Pilot." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Pilot offer en">Start the Pilot<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></span><span><a class="btn btn-line" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%27d%20like%20to%20know%20more%20about%20the%20monthly%20plan." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Monthly offer en">Ask about the monthly plan<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></span><span><a class="btn btn-line" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%20have%20a%20custom%20video%20project%20for%20my%20company." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-surmesure" data-goatcounter-title="Custom offer en">Talk about a project<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></span></div>
   </div>
+  <div class="pcards"><article class="pc pc-pick"><h3>The Pilot</h3><dl><div><dt>Who it's for</dt><dd>Try with no risk</dd></div><div><dt>Videos</dt><dd>1 Meta Ads creative, 15 to 30 s</dd></div><div><dt>Hooks</dt><dd>2 to test</dd></div><div><dt>Turnaround</dt><dd>7 days, 1 round of changes</dd></div><div><dt>Also</dt><dd>Remade if you don't like it</dd></div></dl><a class="btn btn-ink" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%27m%20interested%20in%20the%20Pilot." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-pilote" data-goatcounter-title="Pilot offer en">Start the Pilot<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></article><article class="pc"><h3>Monthly plan</h3><dl><div><dt>Who it's for</dt><dd>Post and test every month</dd></div><div><dt>Videos</dt><dd>2 to 4 a month</dd></div><div><dt>Hooks</dt><dd>2 to 3 per video</dd></div><div><dt>Turnaround</dt><dd>Monthly calendar</dd></div><div><dt>Also</dt><dd>Monthly report, Meta ads management as an option</dd></div></dl><a class="btn btn-line" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%27d%20like%20to%20know%20more%20about%20the%20monthly%20plan." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-mensuel" data-goatcounter-title="Monthly offer en">Ask about the monthly plan<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></article><article class="pc"><h3>Custom</h3><dl><div><dt>Who it's for</dt><dd>Companies and one-off projects</dd></div><div><dt>Videos</dt><dd>Brand film, motion, launch, internal video</dd></div><div><dt>Hooks</dt><dd>Depends on the project</dd></div><div><dt>Turnaround</dt><dd>Quote within 24 h, agreed schedule</dd></div><div><dt>Also</dt><dd>Brief and script approved before production</dd></div></dl><a class="btn btn-line" href="https://wa.me/33612225566?text=Hi%20Thomas%2C%20I%20have%20a%20custom%20video%20project%20for%20my%20company." target="_blank" rel="noopener" data-goatcounter-click="clic-offre-surmesure" data-goatcounter-title="Custom offer en">Talk about a project<i><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></i></a></article></div>
 </section>
 <section class="band method" id="methode">
   <div class="shead"><h2 class="stitle">Process</h2><p class="lead">From brief to test, in five steps.</p></div>
@@ -367,7 +416,7 @@ body{font-size:16px}
 </section>
 <section class="band behind" id="coulisses">
   <div class="shead"><h2 class="stitle">Behind the scenes</h2><p class="lead">One character, many worlds. I keep the same character from shot to shot and scene to scene. That's what makes a real story possible, not just a string of pretty images.</p></div>
-  <div class="chars"><img class="reveal" src="../img/coulisses/c1.jpg" alt="AI character, world 1" loading="lazy"><img class="reveal" src="../img/coulisses/c2.jpg" alt="AI character, world 2" loading="lazy"><img class="reveal" src="../img/coulisses/c3.jpg" alt="AI character, world 3" loading="lazy"><img class="reveal" src="../img/coulisses/c4.jpg" alt="Character reference sheet" loading="lazy"></div>
+  <div class="chars"><img class="reveal" src="../img/coulisses/m-selfie.jpg" alt="Le même personnage IA, en boutique" loading="lazy"><img class="reveal" src="../img/coulisses/m-pont.jpg" alt="Le même personnage IA, sous le pont" loading="lazy"><img class="reveal" src="../img/coulisses/m-montage.jpg" alt="Le même personnage IA, en studio" loading="lazy"><img class="reveal" src="../img/coulisses/m-pont2.jpg" alt="Le même personnage IA, autre plan sous le pont" loading="lazy"></div>
 </section>
 <section class="band about" id="about">
   <div class="shead"><h2 class="stitle">About</h2><p class="lead">6mao is Thomas Simão.</p></div>
@@ -406,7 +455,7 @@ document.querySelectorAll('.play').forEach(function(b){
     var el;
     if(b.dataset.yt){el=document.createElement('iframe');el.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';el.allow='autoplay; encrypted-media; picture-in-picture';el.allowFullscreen=true;el.title='Vidéo';}
     else{el=document.createElement('video');el.src=b.dataset.src;el.controls=true;el.autoplay=true;el.playsInline=true;el.setAttribute('playsinline','');}
-    var d=document.createElement('div');d.className='playing '+(b.classList.contains('v')?'v':'h');d.appendChild(el);var r=b.closest('.reel');(r||b).replaceWith(d);
+    var d=document.createElement('div');d.className='playing '+(b.classList.contains('v')?'v':(b.classList.contains('p45')?'p45':'h'));d.appendChild(el);var r=b.closest('.reel');(r||b).replaceWith(d);
     if(el.play){var p=el.play();if(p&&p.catch)p.catch(function(){});}
   });
 });
@@ -440,6 +489,7 @@ document.querySelectorAll('.play').forEach(function(b){
   ['meta','motion','films'].forEach(function(id){var e=document.getElementById(id);if(e)io.observe(e)});
 })();
 
+(function(){var v0=document.querySelector('.reel .loop');if(v0&&window.matchMedia&&matchMedia('(max-width: 820px)').matches){var bt=v0.parentNode.querySelector('.play');v0.poster=v0.poster.replace('.jpg','-v.jpg');v0.src=v0.getAttribute('src').replace('.mp4','-v.mp4');if(bt){bt.dataset.src=bt.dataset.src.replace('.mp4','-v.mp4');bt.classList.remove('h');bt.classList.add('p45');}v0.parentNode.classList.add('p45');}})();
 (function(){var v=document.querySelector('.reel .loop');if(!v)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();return;}var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();
 
 (function(){
@@ -454,6 +504,13 @@ document.querySelectorAll('.play').forEach(function(b){
   lb.querySelector('.lb-x').addEventListener('click',close);
   lb.addEventListener('click',function(e){if(e.target===lb)close();});
   lb.addEventListener('cancel',function(e){e.preventDefault();close();});
+})();
+
+(function(){
+  var bar=document.querySelector('.bar'),b=bar&&bar.querySelector('.menu-btn');if(!b)return;
+  function set(o){bar.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+  b.addEventListener('click',function(){set(!bar.classList.contains('open'));});
+  bar.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 })();
 
 </script>
